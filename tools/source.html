@@ -243,9 +243,23 @@ a { color: var(--water); }
 @media (prefers-reduced-motion: no-preference) { .waterfill { transition: y 0.6s ease, height 0.6s ease; } }
 </style>
 
+<style>
+/* Jump links under the title, and a heading for the food card (owner's decision, 29 Nov 2026: a tester scrolled past the food card on a phone). */
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;}
+.jump a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--water);text-decoration:none;font-size:0.9rem;font-weight:500;}
+.jump a[hidden]{display:none;}
+#notices-panel,#trip,#food-panel,#sights-section,#depth-correction{scroll-margin-top:12px;}
+#food-sum{margin:-4px 0 12px;}
+.food-menu>summary{list-style:none;align-items:center;min-height:28px;}
+.food-menu>summary::-webkit-details-marker{display:none;}
+.food-menu>summary::before{content:"";flex:0 0 auto;border-left:8px solid var(--water);border-top:6px solid transparent;border-bottom:6px solid transparent;margin-right:4px;}
+.food-menu[open]>summary::before{transform:rotate(90deg);}
+.food-menu:not([open]){background:var(--sunk);}
+</style>
 <header class="masthead">
   <h1>Shannon Chart Depth</h1>
   <p class="sub">Shannon water levels, locks, forecasts and notices, Killaloe to Lough Key. Depth correction at the foot of the page.</p>
+  <nav class="jump" id="jump" aria-label="Jump to a section"><a href="#notices-panel">Notices</a><a href="#trip">Travel</a><a href="#food-panel" id="jump-food">Food and pubs</a><a href="#sights-section">Sights</a><a href="#depth-correction">Depth</a></nav>
 </header>
 
 <div class="wrap">
@@ -314,7 +328,7 @@ a { color: var(--water); }
         <p class="fine" id="wx-meta"></p>
         <p class="fine" id="wx-hourly" hidden></p>
       </section>
-      <section class="panel notices">
+      <section class="panel notices" id="notices-panel">
         <div class="wx-head">
           <h2>Marine notices</h2>
           <span class="fine" id="notices-asof">Live notices as of 13 Oct 2026</span>
@@ -346,6 +360,8 @@ a { color: var(--water); }
       </section>
       <section class="panel" id="food-panel">
         <div id="food-box" hidden>
+          <h2 id="food-title">Eating and drinking ashore</h2>
+          <p class="fine" id="food-sum"></p>
           <div class="food" id="food"></div>
           <p class="fine" id="food-asof" hidden>Hours, phones and menus from each venue's own website, checked 13 Oct 2026. Star ratings and reviews are on each venue's Google listing.</p>
         </div>
@@ -2154,6 +2170,10 @@ a { color: var(--water); }
       if (area && lastArea[s.key] !== area) { s.items.push(area); lastArea[s.key] = area; }
       s.items.push(v);
     });
+    var nOf = function (s) { return s.items.filter(function (v) { return !v.area && v.id; }).length; };
+    var nEat = nOf(sections[0]), nPub = nOf(sections[1]);
+    $("food-sum").textContent = nEat + (nEat === 1 ? " place" : " places") + " to eat" +
+      (nPub ? " and " + nPub + (nPub === 1 ? " pub" : " pubs") : "") + " along " + r.name + ". Tap a list to open it.";
     sections.forEach(function (s) {
       var count = s.items.filter(function (v) { return !v.area && v.id; }).length;
       if (!count && s.key === "pubs") return;
@@ -2346,7 +2366,29 @@ a { color: var(--water); }
     }
     p.hidden = !show;
   }
+  // Jump links under the title (owner's decision, 29 Nov 2026): a link is hidden when its section is not shown for this stretch.
+  function syncJump() {
+    var links = document.querySelectorAll("#jump a");
+    for (var i = 0; i < links.length; i++) {
+      var t = document.getElementById(links[i].getAttribute("href").slice(1));
+      links[i].hidden = !t || t.hidden || getComputedStyle(t).display === "none";
+    }
+  }
+  (function () {
+    var nav = document.getElementById("jump");
+    if (!nav) return;
+    nav.addEventListener("click", function (ev) {
+      var a = ev.target.closest ? ev.target.closest("a") : null;
+      if (!a) return;
+      var t = document.getElementById(a.getAttribute("href").slice(1));
+      if (!t) return;
+      ev.preventDefault();
+      var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      t.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+    });
+  })();
   function render() {
+    setTimeout(syncJump, 0);
     var r = reach(), s = settings(r), cill = r.cills[s.cill];
     var rd = reading(r), man = manualOf(r);
     var pub = datumOf(r), cd = checkedOf(r);
