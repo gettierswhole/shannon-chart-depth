@@ -537,7 +537,7 @@
       lake: true, alts: [{ label: "7 ft over the Athlone cill (Waterways Ireland's summer level, the old figure)", cill: 0, feet: 7 }, { label: "5 ft over the Athlone cill (the CSIG's 2019 forum figure)", cill: 0, feet: 5 }],
       weather: ["ree"],
       sunAt: [53.55, -7.98],
-      bridge: false,
+      bridge: true,
       contacts: [["Athlone Lock", "+353 (0)90 649 2026"], ["Tarmonbarry and Cloondara Locks", "+353 (0)87 922 2020"]],
       // Day keys: 0 = Sunday … 6 = Saturday; null = closed. Hours from venue websites only.
       food: [
@@ -816,6 +816,8 @@
   var M6_SOFFIT = 39.583;
   function renderAirDraft() {
     var box = $("airdraft-box"), f = state.feeds.athloneus;
+    // Shown on the Lough Ree and Meelick – Athlone cards only (owner's decision, 29 Nov 2026).
+    if (state.reach !== "ree" && state.reach !== "mid") { box.hidden = true; return; }
     if (!f || typeof f.level !== "number") { box.hidden = true; return; }
     var age = Date.now() - new Date(f.time).getTime();
     if (!(age < 48 * 3600e3)) { box.hidden = true; return; }
@@ -837,6 +839,8 @@
   function renderKillaloeAirDraft() {
     var box = $("kairdraft-box"), e = state.esb && state.esb.pierHead;
     if (!box) return;
+    // Shown on the Lough Derg card only (owner's decision, 29 Nov 2026).
+    if (state.reach !== "derg") { box.hidden = true; return; }
     if (!e || typeof e.level !== "number" || !e.time) { box.hidden = true; return; }
     var age = Date.now() - new Date(e.time).getTime();
     if (!(age >= 0 && age < 36 * 3600e3)) { box.hidden = true; return; }
