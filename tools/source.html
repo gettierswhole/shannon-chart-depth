@@ -259,7 +259,7 @@ a { color: var(--water); }
 <header class="masthead">
   <h1>Shannon Chart Depth</h1>
   <p class="sub">Shannon water levels, locks, forecasts and notices, Killaloe to Lough Key. Depth correction at the foot of the page.</p>
-  <nav class="jump" id="jump" aria-label="Jump to a section"><a href="#notices-panel">Notices</a><a href="#trip">Travel</a><a href="#food-panel" id="jump-food">Food and pubs</a><a href="#sights-section">Sights</a><a href="#depth-correction">Depth</a></nav>
+  <nav class="jump" id="jump" aria-label="Jump to a section"><a href="#notices-panel">Notices</a><a href="#food-panel" id="jump-food">Food and pubs</a><a href="#trip">Travel</a><a href="#sights-section">Sights</a><a href="#depth-correction">Depth</a></nav>
 </header>
 
 <div class="wrap">
@@ -342,6 +342,14 @@ a { color: var(--water); }
           <p class="fine" id="events-note"></p>
         </div>
       </section>
+      <section class="panel" id="food-panel">
+        <div id="food-box" hidden>
+          <h2 id="food-title">Eating and drinking ashore</h2>
+          <p class="fine" id="food-sum"></p>
+          <div class="food" id="food"></div>
+          <p class="fine" id="food-asof" hidden>Hours, phones and menus from each venue's own website, checked 13 Oct 2026. Star ratings and reviews are on each venue's Google listing.</p>
+        </div>
+      </section>
       <section class="panel calc" id="trip">
         <div class="wx-head">
           <h2>Time to travel</h2>
@@ -357,14 +365,6 @@ a { color: var(--water); }
           <div class="res" id="trip-eta-box"><div class="label">Arrive about</div><div class="v" id="trip-eta">–</div><div class="ft" id="trip-eta-ft"></div></div>
         </div>
         <p class="fine">Cruising hours from the shannon-river.com distance chart, counted only between sunrise and 30 minutes before sunset, plus 20 minutes per lock, Waterways Ireland lock hours and lunch breaks, Portumna Bridge openings and announced closures. Allow extra for the weather.</p>
-      </section>
-      <section class="panel" id="food-panel">
-        <div id="food-box" hidden>
-          <h2 id="food-title">Eating and drinking ashore</h2>
-          <p class="fine" id="food-sum"></p>
-          <div class="food" id="food"></div>
-          <p class="fine" id="food-asof" hidden>Hours, phones and menus from each venue's own website, checked 13 Oct 2026. Star ratings and reviews are on each venue's Google listing.</p>
-        </div>
       </section>
   </div>
 
