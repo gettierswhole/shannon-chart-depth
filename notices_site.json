@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-11-30T14:52:18Z",
+"checked": "2026-11-30T15:52:23Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -70,22 +70,6 @@
 "posted": "2026-10-26",
 "url": "https://www.waterwaysireland.org/news/marine-notice-no-117-of-2026",
 "detail": "Lower Bann – Carnroe Lock Closure Posted: 26/10/2026",
-"firstSeen": "2026-11-03T23:03:53Z",
-"baseline": true,
-"listed": true,
-"shannon": false,
-"kind": "restriction"
-},
-{
-"no": "104",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 104 of 2026",
-"heading": "Grand Canal Temporary Closure of 7th Lock",
-"posted": "2026-10-19",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-104-of-2026",
-"detail": "Grand Canal Temporary Closure of 7th Lock Posted: 19/10/2026",
 "firstSeen": "2026-11-03T23:03:53Z",
 "baseline": true,
 "listed": true,
@@ -265,10 +249,28 @@
 "listed": true,
 "shannon": true,
 "kind": ""
+},
+{
+"no": "104",
+"year": "2026",
+"update": false,
+"special": false,
+"title": "Marine Notice No. 104 of 2026",
+"heading": "Grand Canal Temporary Closure of 7th Lock",
+"posted": "2026-10-19",
+"url": "https://www.waterwaysireland.org/news/marine-notice-no-104-of-2026",
+"detail": "Grand Canal Temporary Closure of 7th Lock Posted: 19/10/2026",
+"firstSeen": "2026-11-03T23:03:53Z",
+"baseline": true,
+"listed": false,
+"shannon": false,
+"kind": "restriction",
+"missed": 1,
+"missedSince": "2026-11-30T15:52:23Z"
 }
 ],
-"lastGood": "2026-11-30T14:52:18Z",
-"count": 14,
+"lastGood": "2026-11-30T15:52:23Z",
+"count": 13,
 "liveNote": true,
 "ok": true
 }
