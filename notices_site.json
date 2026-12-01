@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-01T16:51:51Z",
+"checked": "2026-12-01T17:51:56Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -226,35 +226,13 @@
 "url": "https://www.waterwaysireland.org/news/marine-notice-no-125-of-2026",
 "detail": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge Posted: 16/11/2026",
 "firstSeen": "2026-11-16T22:19:09Z",
-"text": "Waterways Ireland advises masters of vessels that minor works by Westmeath County Council on Athlone Town Bridge between Tuesday 17 November and Tuesday 24 November 2026 will impact vessel passage under the bridge.\n\nThe works will require the temporary closure of the navigable arch. Masters of vessels must comply with all instructions given by the safety boat crews throughout the works.\n\nWaterways Ireland thanks its customers for their cooperation and understanding during these works.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
-"textHash": "43ce1d8523c8f173",
-"textAt": "2026-11-30T22:53:00Z",
-"textTried": "2026-11-30T22:53:00Z",
-"pageHeading": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge",
 "listed": false,
 "shannon": true,
 "kind": "restriction",
-"missed": 1,
-"missedSince": "2026-12-01T16:51:51Z"
-},
-{
-"no": "46",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice 46 of 2026",
-"heading": "River Barrow – Restricted Navigation",
-"posted": "2026-04-30",
-"url": "https://www.waterwaysireland.org/news/marine-notice-46-of-2026",
-"detail": "River Barrow – Restricted Navigation Posted: 30/04/2026",
-"firstSeen": "2026-11-24T20:50:01Z",
-"listed": false,
-"shannon": false,
-"kind": "restriction",
-"delisted": "2026-11-30T16:52:28Z"
+"delisted": "2026-12-01T16:51:51Z"
 }
 ],
-"lastGood": "2026-12-01T16:51:51Z",
+"lastGood": "2026-12-01T17:51:56Z",
 "count": 11,
 "liveNote": true,
 "ok": true
