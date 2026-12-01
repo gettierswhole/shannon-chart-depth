@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-01T15:51:46Z",
+"checked": "2026-12-01T16:51:51Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -16,26 +16,6 @@
 "firstSeen": "2026-11-24T12:41:40Z",
 "listed": true,
 "shannon": false,
-"kind": "restriction"
-},
-{
-"no": "125",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 125 of 2026",
-"heading": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge",
-"posted": "2026-11-16",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-125-of-2026",
-"detail": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge Posted: 16/11/2026",
-"firstSeen": "2026-11-16T22:19:09Z",
-"text": "Waterways Ireland advises masters of vessels that minor works by Westmeath County Council on Athlone Town Bridge between Tuesday 17 November and Tuesday 24 November 2026 will impact vessel passage under the bridge.\n\nThe works will require the temporary closure of the navigable arch. Masters of vessels must comply with all instructions given by the safety boat crews throughout the works.\n\nWaterways Ireland thanks its customers for their cooperation and understanding during these works.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
-"textHash": "43ce1d8523c8f173",
-"textAt": "2026-11-30T22:53:00Z",
-"textTried": "2026-11-30T22:53:00Z",
-"pageHeading": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge",
-"listed": true,
-"shannon": true,
 "kind": "restriction"
 },
 {
@@ -236,6 +216,28 @@
 "kind": ""
 },
 {
+"no": "125",
+"year": "2026",
+"update": false,
+"special": false,
+"title": "Marine Notice No. 125 of 2026",
+"heading": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge",
+"posted": "2026-11-16",
+"url": "https://www.waterwaysireland.org/news/marine-notice-no-125-of-2026",
+"detail": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge Posted: 16/11/2026",
+"firstSeen": "2026-11-16T22:19:09Z",
+"text": "Waterways Ireland advises masters of vessels that minor works by Westmeath County Council on Athlone Town Bridge between Tuesday 17 November and Tuesday 24 November 2026 will impact vessel passage under the bridge.\n\nThe works will require the temporary closure of the navigable arch. Masters of vessels must comply with all instructions given by the safety boat crews throughout the works.\n\nWaterways Ireland thanks its customers for their cooperation and understanding during these works.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
+"textHash": "43ce1d8523c8f173",
+"textAt": "2026-11-30T22:53:00Z",
+"textTried": "2026-11-30T22:53:00Z",
+"pageHeading": "Shannon Navigation – Temporary Restriction at Athlone Town Bridge",
+"listed": false,
+"shannon": true,
+"kind": "restriction",
+"missed": 1,
+"missedSince": "2026-12-01T16:51:51Z"
+},
+{
 "no": "46",
 "year": "2026",
 "update": false,
@@ -250,27 +252,10 @@
 "shannon": false,
 "kind": "restriction",
 "delisted": "2026-11-30T16:52:28Z"
-},
-{
-"no": "104",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 104 of 2026",
-"heading": "Grand Canal Temporary Closure of 7th Lock",
-"posted": "2026-10-19",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-104-of-2026",
-"detail": "Grand Canal Temporary Closure of 7th Lock Posted: 19/10/2026",
-"firstSeen": "2026-11-03T23:03:53Z",
-"baseline": true,
-"listed": false,
-"shannon": false,
-"kind": "restriction",
-"delisted": "2026-11-30T15:52:23Z"
 }
 ],
-"lastGood": "2026-12-01T15:51:46Z",
-"count": 12,
+"lastGood": "2026-12-01T16:51:51Z",
+"count": 11,
 "liveNote": true,
 "ok": true
 }
