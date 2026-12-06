@@ -21,10 +21,17 @@
 # Usage: python3 tools/update_esb.py esb.json            (fetch and update)
 #        python3 tools/update_esb.py --parse pierHead file.pdf    (print what a saved PDF holds, read as that gauge)
 #        python3 tools/update_esb.py --recheck esb.json    (no fetch: apply the corrections and the cross-check)
-import datetime, json, re, sys, urllib.request, zlib
+import datetime, hashlib, http.client, json, re, ssl, sys, urllib.request, zlib
 from zoneinfo import ZoneInfo
 
 BASE = "http://www.esbhydro.ie/Shannon/"
+# From 3 Dec 2026 the ESB's server answers on port 80 in TLS only, with a self-signed certificate that names
+# another host (CN=apq-ariba.cld1.tld.int), and nothing answers on 443. Measured from GitHub runners, 6 Dec 2026.
+# The normal check cannot pass, so the files are read over TLS on port 80 and only this one certificate is
+# accepted, by the sha256 of its DER bytes. If the ESB change it, the run fails and says so; owner's decision
+# of 6 Dec 2026. Plain http is tried after, in case the ESB put the old way back. See claude/esb-feed-status.md.
+TLS_HOST, TLS_PORT, TLS_PATH = "www.esbhydro.ie", 80, "/Shannon/"
+TLS_PIN = "d5d11cf60f926ee5ee1f860541ed519e9eb3120aff2fecef175202f0ff7b5f13"
 # Lough Derg has stood between 32.0 (statutory minimum) and 34.76 (Portumna, Nov 2009) m Poolbeg.
 # Ardnacrusha takes up to about 400 m3/s; the Parteen total has passed 650 in floods.
 GAUGES = {
@@ -177,10 +184,38 @@ def save(doc, path):
         f.write("\n")
 
 
+def fetch_pinned(name):
+    """Read a file over TLS on port 80, accepting only the pinned certificate."""
+    ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE  # replaced by the pin below, checked before any request is sent
+    conn = http.client.HTTPSConnection(TLS_HOST, TLS_PORT, timeout=60, context=ctx)
+    try:
+        conn.connect()
+        got = hashlib.sha256(conn.sock.getpeercert(binary_form=True)).hexdigest()
+        if got != TLS_PIN:
+            raise ValueError("certificate changed: sha256 %s, expected %s" % (got, TLS_PIN))
+        conn.request("GET", TLS_PATH + name, headers={"User-Agent": AGENT})
+        r = conn.getresponse()
+        body = r.read()
+        if r.status != 200:
+            raise ValueError("HTTP %d" % r.status)
+        return body
+    finally:
+        conn.close()
+
+
 def fetch(name):
-    req = urllib.request.Request(BASE + name, headers={"User-Agent": AGENT})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    try:
+        return fetch_pinned(name)
+    except Exception as e:
+        first = e
+    try:
+        req = urllib.request.Request(BASE + name, headers={"User-Agent": AGENT})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read()
+    except Exception as e:
+        raise ValueError("pinned TLS: %r; plain http: %r" % (first, e))
 
 
 def main():
