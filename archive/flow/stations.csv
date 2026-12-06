@@ -1,13 +1,13 @@
 station_no,station,name,river,joins,has_flow,in_opw_flow_list,first_day,last_day,days_with_mean,days_with_any
-26085,jamestown,Jamestown,Shannon,"main river, above Lough Ree",yes,yes,2019-02-06,2026-11-07,1062,1102
-26019,mullagh,Mullagh,Camlin,joins at Tarmonbarry / Cloondara,yes,yes,1953-09-16,2026-11-29,25803,25908
-26021,ballymahon,Ballymahon,Inny,into Lough Ree,yes,yes,1965-10-02,2026-11-29,18856,21392
-26027,athlone,Athlone,Shannon,"main river, below Athlone weir",yes,yes,1992-07-23,2026-11-29,11990,12458
-26005,derrycahill,Derrycahill,Suck,joins below Shannonbridge,yes,yes,1954-10-01,2026-11-29,25559,25712
-26007,bellagill,Bellagill,Suck,joins below Shannonbridge,yes,yes,1968-09-01,2026-11-29,18044,18044
-26354,ballinasloe_town,Ballinasloe Town,Suck,joins below Shannonbridge,yes,yes,2020-07-02,2026-11-29,1395,2342
-25006,ferbane,Ferbane,Brosna,joins above Banagher,yes,yes,1952-01-01,2026-11-29,25286,25775
-25017,banagher,Banagher,Shannon,"main river, Banagher",yes,yes,1989-01-02,2026-11-29,5412,5436
-25021,croghan,Croghan,Little Brosna,joins below Victoria Lock,yes,yes,1963-06-14,2026-11-29,21793,21979
-25029,clarianna,Clarianna,Nenagh,into Lough Derg,yes,yes,1972-01-01,2026-11-29,17814,18819
-25030,scarriff,Scarriff,Graney,into Lough Derg,yes,yes,1972-10-01,2026-11-29,19154,19184
+26085,jamestown,Jamestown,Shannon,"main river, above Lough Ree",yes,yes,2019-02-06,2026-12-06,1062,1109
+26019,mullagh,Mullagh,Camlin,joins at Tarmonbarry / Cloondara,yes,yes,1953-09-16,2026-12-06,25803,25915
+26021,ballymahon,Ballymahon,Inny,into Lough Ree,yes,yes,1965-10-02,2026-12-06,18863,21399
+26027,athlone,Athlone,Shannon,"main river, below Athlone weir",yes,yes,1992-07-23,2026-12-06,11990,12465
+26005,derrycahill,Derrycahill,Suck,joins below Shannonbridge,yes,yes,1954-10-01,2026-12-06,25559,25719
+26007,bellagill,Bellagill,Suck,joins below Shannonbridge,yes,yes,1968-09-01,2026-12-06,18051,18051
+26354,ballinasloe_town,Ballinasloe Town,Suck,joins below Shannonbridge,yes,yes,2020-07-02,2026-12-06,1395,2349
+25006,ferbane,Ferbane,Brosna,joins above Banagher,yes,yes,1952-01-01,2026-12-06,25286,25782
+25017,banagher,Banagher,Shannon,"main river, Banagher",yes,yes,1989-01-02,2026-12-06,5412,5443
+25021,croghan,Croghan,Little Brosna,joins below Victoria Lock,yes,yes,1963-06-14,2026-12-06,21793,21986
+25029,clarianna,Clarianna,Nenagh,into Lough Derg,yes,yes,1972-01-01,2026-12-06,17814,18826
+25030,scarriff,Scarriff,Graney,into Lough Derg,yes,yes,1972-10-01,2026-12-06,19154,19191
