@@ -11,22 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Probe
+      - name: Probe 2
         run: |
           set +e
           date -u
-          for h in www.esbhydro.ie esbhydro.ie; do echo "== DNS $h"; getent ahosts $h | head -4; dig +short $h A; dig +short $h CNAME; done
+          sudo apt-get install -y -qq whois >/dev/null 2>&1
+          echo "== whois 45.67.190.174"; whois 45.67.190.174 | grep -i -E "^(inetnum|netname|descr|org-name|org|country|route|origin|NetName|OrgName)" | head -15
+          echo "== reverse DNS"; dig +short -x 45.67.190.174
+          echo "== DNS via 1.1.1.1 and 8.8.8.8"; dig +short www.esbhydro.ie @1.1.1.1; dig +short www.esbhydro.ie @8.8.8.8; dig +short NS esbhydro.ie; dig +short SOA esbhydro.ie
           F=06-Pier-Head-Killaloe.pdf
-          for u in http://www.esbhydro.ie/Shannon/ http://www.esbhydro.ie/Shannon/$F https://www.esbhydro.ie/Shannon/$F https://esbhydro.ie/Shannon/$F http://esbhydro.ie/Shannon/$F https://www.esbhydro.ie/ ; do
-            echo "== HEAD $u"; curl -sS -m 30 -I "$u" 2>&1 | head -15
-            echo "-- GET first bytes"; curl -sS -m 30 "$u" 2>&1 | head -c 120 | xxd | head -4
-          done
-          echo "== raw port 80 reply"; printf 'GET /Shannon/ HTTP/1.1\r\nHost: www.esbhydro.ie\r\nConnection: close\r\n\r\n' | timeout 20 nc www.esbhydro.ie 80 | head -c 200 | xxd
-          echo "== TLS on 443"; echo | timeout 20 openssl s_client -connect www.esbhydro.ie:443 -servername www.esbhydro.ie 2>&1 | grep -E "subject=|issuer=|Protocol|Cipher|Verify|NotAfter|alert|error" | head -12
-          echo "== TLS on 80 (is port 80 speaking TLS?)"; echo | timeout 20 openssl s_client -connect www.esbhydro.ie:80 -servername www.esbhydro.ie 2>&1 | grep -E "subject=|issuer=|Protocol|Cipher|Verify|alert|error|CONNECTED" | head -12
-          echo | timeout 20 openssl s_client -connect www.esbhydro.ie:443 -servername www.esbhydro.ie 2>/dev/null | openssl x509 -noout -dates -subject -ext subjectAltName 2>&1 | head
-          for f in 05-Portumna-Bridge.pdf 06-Pier-Head-Killaloe.pdf 07-Total-Ardnacrusha-Flow.pdf 08-Total-Parteen-Weir-Flow.pdf; do echo "== https $f"; curl -sS -m 30 -o /tmp/$f -w '%{http_code} %{content_type} %{size_download} %{url_effective}\n' -D - "https://www.esbhydro.ie/Shannon/$f" | grep -i -E "^HTTP|last-modified|content-type|location|^[0-9]{3} "; head -c 8 /tmp/$f; echo; done
-          echo "== python urllib https test"; python3 -c "
-          import urllib.request
-          r=urllib.request.urlopen(urllib.request.Request('https://www.esbhydro.ie/Shannon/06-Pier-Head-Killaloe.pdf',headers={'User-Agent':'shannon-chart-depth probe'}),timeout=60)
-          b=r.read(); print(r.status, len(b), b[:8], r.headers.get('Last-Modified'))"
+          echo "== HTTP inside TLS on port 80 (cert not checked, test only)"; curl -sS -k -m 30 -D - -o /tmp/p.bin "https://www.esbhydro.ie:80/Shannon/$F" | head -15; head -c 8 /tmp/p.bin | xxd
+          echo "== same, folder"; curl -sS -k -m 30 "https://www.esbhydro.ie:80/Shannon/" | head -c 400; echo
+          echo "== port scan 80 443 8080 8443"; for p in 80 443 8080 8443; do timeout 8 bash -c "</dev/tcp/www.esbhydro.ie/$p" && echo "$p open" || echo "$p closed/timeout"; done
+          echo "== esb.ie hydrometric pages"; for u in https://esb.ie/what-we-do/generation-and-trading/hydrometric-information https://www.esb.ie/what-we-do/generation-and-trading/hydrometric-information https://esb.ie/hydrometric; do echo "-- $u"; curl -sS -L -m 30 -A "Mozilla/5.0" -o /tmp/h.html -w '%{http_code} %{url_effective}\n' "$u"; grep -o -i -E 'href="[^"]*(\.pdf|esbhydro|Shannon)[^"]*"' /tmp/h.html | sort -u | head -30; done
