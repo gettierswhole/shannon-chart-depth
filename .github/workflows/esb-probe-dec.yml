@@ -11,16 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Probe 2
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Probe 3
         run: |
           set +e
           date -u
-          sudo apt-get install -y -qq whois >/dev/null 2>&1
-          echo "== whois 45.67.190.174"; whois 45.67.190.174 | grep -i -E "^(inetnum|netname|descr|org-name|org|country|route|origin|NetName|OrgName)" | head -15
-          echo "== reverse DNS"; dig +short -x 45.67.190.174
-          echo "== DNS via 1.1.1.1 and 8.8.8.8"; dig +short www.esbhydro.ie @1.1.1.1; dig +short www.esbhydro.ie @8.8.8.8; dig +short NS esbhydro.ie; dig +short SOA esbhydro.ie
-          F=06-Pier-Head-Killaloe.pdf
-          echo "== HTTP inside TLS on port 80 (cert not checked, test only)"; curl -sS -k -m 30 -D - -o /tmp/p.bin "https://www.esbhydro.ie:80/Shannon/$F" | head -15; head -c 8 /tmp/p.bin | xxd
-          echo "== same, folder"; curl -sS -k -m 30 "https://www.esbhydro.ie:80/Shannon/" | head -c 400; echo
-          echo "== port scan 80 443 8080 8443"; for p in 80 443 8080 8443; do timeout 8 bash -c "</dev/tcp/www.esbhydro.ie/$p" && echo "$p open" || echo "$p closed/timeout"; done
-          echo "== esb.ie hydrometric pages"; for u in https://esb.ie/what-we-do/generation-and-trading/hydrometric-information https://www.esb.ie/what-we-do/generation-and-trading/hydrometric-information https://esb.ie/hydrometric; do echo "-- $u"; curl -sS -L -m 30 -A "Mozilla/5.0" -o /tmp/h.html -w '%{http_code} %{url_effective}\n' "$u"; grep -o -i -E 'href="[^"]*(\.pdf|esbhydro|Shannon)[^"]*"' /tmp/h.html | sort -u | head -30; done
+          echo "== certificate on port 80"; echo | openssl s_client -connect www.esbhydro.ie:80 -servername www.esbhydro.ie 2>/dev/null | openssl x509 -noout -subject -issuer -dates -fingerprint -sha256
+          echo | openssl s_client -connect esbhydro.ie:80 -servername esbhydro.ie 2>/dev/null | openssl x509 -noout -fingerprint -sha256
+          for f in 05-Portumna-Bridge.pdf 06-Pier-Head-Killaloe.pdf 07-Total-Ardnacrusha-Flow.pdf 08-Total-Parteen-Weir-Flow.pdf 01-Shannon-Hydro-Forecast.pdf; do
+            curl -sS -k -m 30 -o /tmp/$f -D /tmp/$f.h "https://www.esbhydro.ie:80/Shannon/$f"; echo "== $f $(head -1 /tmp/$f.h) $(grep -i last-modified /tmp/$f.h) bytes $(wc -c </tmp/$f)"; done
+          for k in pierHead:06-Pier-Head-Killaloe.pdf portumna:05-Portumna-Bridge.pdf ardnacrusha:07-Total-Ardnacrusha-Flow.pdf parteen:08-Total-Parteen-Weir-Flow.pdf; do echo "== parse ${k%%:*}"; python3 tools/update_esb.py --parse ${k%%:*} /tmp/${k#*:} | tail -8; done
