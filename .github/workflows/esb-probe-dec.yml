@@ -1,5 +1,5 @@
 name: ESB probe (Dec 2026, temporary)
-# One-off diagnostic for the esb.yml failures since 3 Dec 2026. Runs only on a push to this branch. Writes nothing.
+# One-off test of the pinned-certificate fetch in tools/update_esb.py. Runs only on a push to this branch. Writes nothing to the repo.
 on:
   push:
     branches: [claude/project-thread-g4d6aw]
@@ -12,13 +12,16 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main}
-      - name: Probe 3
+      - name: Test 1, the script as it will run
         run: |
-          set +e
-          date -u
-          echo "== certificate on port 80"; echo | openssl s_client -connect www.esbhydro.ie:80 -servername www.esbhydro.ie 2>/dev/null | openssl x509 -noout -subject -issuer -dates -fingerprint -sha256
-          echo | openssl s_client -connect esbhydro.ie:80 -servername esbhydro.ie 2>/dev/null | openssl x509 -noout -fingerprint -sha256
-          for f in 05-Portumna-Bridge.pdf 06-Pier-Head-Killaloe.pdf 07-Total-Ardnacrusha-Flow.pdf 08-Total-Parteen-Weir-Flow.pdf 01-Shannon-Hydro-Forecast.pdf; do
-            curl -sS -k -m 30 -o /tmp/$f -D /tmp/$f.h "https://www.esbhydro.ie:80/Shannon/$f"; echo "== $f $(head -1 /tmp/$f.h) $(grep -i last-modified /tmp/$f.h) bytes $(wc -c </tmp/$f)"; done
-          for k in pierHead:06-Pier-Head-Killaloe.pdf portumna:05-Portumna-Bridge.pdf ardnacrusha:07-Total-Ardnacrusha-Flow.pdf parteen:08-Total-Parteen-Weir-Flow.pdf; do echo "== parse ${k%%:*}"; python3 tools/update_esb.py --parse ${k%%:*} /tmp/${k#*:} | tail -8; done
+          cp esb.json /tmp/esb.json
+          python3 tools/update_esb.py /tmp/esb.json
+          echo "exit $?"
+          python3 -c "import json;d=json.load(open('/tmp/esb.json'));[print(k,d[k]['time'],d[k].get('level',d[k].get('flow')),len(d[k]['history'])) for k in ('pierHead','portumna','ardnacrusha','parteen')]"
+          diff <(python3 -m json.tool esb.json) <(python3 -m json.tool /tmp/esb.json) | head -60
+      - name: Test 2, a wrong pin must fail
+        run: |
+          sed 's/^TLS_PIN = ".*"/TLS_PIN = "00"/' tools/update_esb.py > /tmp/bad.py
+          cp esb.json /tmp/esb2.json
+          python3 /tmp/bad.py /tmp/esb2.json; echo "exit $? (expected 1)"
+          cmp esb.json /tmp/esb2.json && echo "esb.json untouched"
