@@ -1,0 +1,40 @@
+name: Check preview
+# Checks the preview of the public page (test/next/) each time the sync task pushes a new one, and the live page
+# beside it. Changes nothing: a red mark here means "do not promote". Screenshots are kept with the run.
+on:
+  push:
+    branches: [main]
+    paths: ["test/next/**", "tools/source.html", "tools/build_public.py", "tools/build_preview.py", "tools/check_page.py", "tools/check_render.js", ".github/workflows/check-preview.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install the headless browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: The preview is built from tools/source.html as it stands
+        run: |
+          cp test/next/index.html /tmp/next-committed.html
+          python3 tools/build_preview.py tools/source.html .
+          cmp test/next/index.html /tmp/next-committed.html
+      - name: Page checks (scripts, required parts, never-public material)
+        run: python3 tools/check_page.py . test/next/index.html
+      - name: Phone-size render (preview, then the live page for comparison)
+        run: |
+          node tools/check_render.js . shots test/next/
+          node tools/check_render.js . shots "" || echo "::warning::The live page has problems the preview may fix"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots/
+          retention-days: 14
