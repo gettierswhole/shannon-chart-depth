@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-11T19:51:39Z",
+"checked": "2026-12-11T20:51:44Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -179,8 +179,8 @@
 "baseline": true,
 "text": "Waterways Ireland wishes to advise Masters of Vessels and waterway users of navigation restrictions at Hartley Bridge on the Shannon Navigation, May 2026 – September 2027\n\nJons Civil Engineering, on behalf of Leitrim County Council, will commence construction of a new bridge at Hartley, located mid-way between Carrick-on-Shannon and Leitrim. Instream works are scheduled to commence on Thursday, 21 May 2026. A temporary vessel traffic management arrangement will be in place for the duration of the works, expected to continue until September 2027. Due to Inland Fisheries Ireland requirements, in-water construction can only take place from May to September.\n\nMasters of vessels are requested to comply with all onsite signage and directions from works personnel, as per the diagram below:\n\nDuring construction:\n\n• Vessels travelling upstream (from Carrick) must give way and yield to vessels travelling downstream (from Leitrim).\n\n• Vessel passage will be restricted to the centre arch only.\n\n• The upstream arch will be permanently closed for the duration of the works.\n\n• Speed restriction of 5 km/h applies within 200m of the works.\n\n• Masters are legally responsible for their boat's wash/wake and must be considerate of the works area.\n\n• Masters must always proceed with caution, in accordance with the Bye-Laws.\n\nThe navigation will likely require temporary closures for specific elements of the works. We will issue separate Marine Notices in advance of any such closures, ideally outside the main boating season.\n\nWaterways Ireland thanks waterway users for their cooperation and apologises for any inconvenience caused.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
 "textHash": "810e7cc7e88ed629",
-"textAt": "2026-12-10T20:51:29Z",
-"textTried": "2026-12-10T20:51:29Z",
+"textAt": "2026-12-11T20:51:47Z",
+"textTried": "2026-12-11T20:51:47Z",
 "pageHeading": "Shannon Navigation Restrictions for Construction of New Hartley Bridge",
 "listed": true,
 "shannon": true,
@@ -241,7 +241,7 @@
 "delisted": "2026-12-11T09:50:49Z"
 }
 ],
-"lastGood": "2026-12-11T19:51:39Z",
+"lastGood": "2026-12-11T20:51:44Z",
 "count": 11,
 "liveNote": true,
 "ok": true
