@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-12T14:51:01Z",
+"checked": "2026-12-12T15:51:06Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -17,21 +17,6 @@
 "listed": true,
 "shannon": false,
 "kind": ""
-},
-{
-"no": "128",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 128 of 2026",
-"heading": "Grand Canal – Restricted Navigation 16th Level",
-"posted": "2026-12-05",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-128-of-2026",
-"detail": "Grand Canal – Restricted Navigation 16th Level Posted: 05/12/2026",
-"firstSeen": "2026-12-05T15:51:13Z",
-"listed": true,
-"shannon": false,
-"kind": "restriction"
 },
 {
 "no": "126",
@@ -206,10 +191,27 @@
 "listed": true,
 "shannon": true,
 "kind": ""
+},
+{
+"no": "128",
+"year": "2026",
+"update": false,
+"special": false,
+"title": "Marine Notice No. 128 of 2026",
+"heading": "Grand Canal – Restricted Navigation 16th Level",
+"posted": "2026-12-05",
+"url": "https://www.waterwaysireland.org/news/marine-notice-no-128-of-2026",
+"detail": "Grand Canal – Restricted Navigation 16th Level Posted: 05/12/2026",
+"firstSeen": "2026-12-05T15:51:13Z",
+"listed": false,
+"shannon": false,
+"kind": "restriction",
+"missed": 1,
+"missedSince": "2026-12-12T15:51:06Z"
 }
 ],
-"lastGood": "2026-12-12T14:51:01Z",
-"count": 11,
+"lastGood": "2026-12-12T15:51:06Z",
+"count": 10,
 "liveNote": true,
 "ok": true
 }
