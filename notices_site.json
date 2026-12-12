@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-12T09:50:36Z",
+"checked": "2026-12-12T10:50:41Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -206,42 +206,9 @@
 "listed": true,
 "shannon": true,
 "kind": ""
-},
-{
-"no": "127",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 127 of 2026",
-"heading": "Lower Bann – Restricted Navigation Portglenone Bridge",
-"posted": "2026-12-04",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-127-of-2026",
-"detail": "Lower Bann – Restricted Navigation Portglenone Bridge Posted: 04/12/2026",
-"firstSeen": "2026-12-04T10:50:46Z",
-"listed": false,
-"shannon": false,
-"kind": "restriction",
-"delisted": "2026-12-11T09:50:49Z"
-},
-{
-"no": "117",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 117 of 2026",
-"heading": "Lower Bann – Carnroe Lock Closure",
-"posted": "2026-10-26",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-117-of-2026",
-"detail": "Lower Bann – Carnroe Lock Closure Posted: 26/10/2026",
-"firstSeen": "2026-11-03T23:03:53Z",
-"baseline": true,
-"listed": false,
-"shannon": false,
-"kind": "restriction",
-"delisted": "2026-12-11T09:50:49Z"
 }
 ],
-"lastGood": "2026-12-12T09:50:36Z",
+"lastGood": "2026-12-12T10:50:41Z",
 "count": 11,
 "liveNote": true,
 "ok": true
