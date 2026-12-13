@@ -7908,7 +7908,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26074,blackrock_lock,46.19,254,unchecked (provisional),100.0
 2026-12-04,26074,blackrock_lock,46.14,254,unchecked (provisional),100.0
 2026-12-05,26074,blackrock_lock,46.11,254,unchecked (provisional),100.0
-2026-12-06,26074,blackrock_lock,46.08,254,unchecked (provisional),41.67
+2026-12-06,26074,blackrock_lock,46.06,254,unchecked (provisional),100.0
+2026-12-07,26074,blackrock_lock,46.02,254,unchecked (provisional),100.0
+2026-12-08,26074,blackrock_lock,45.97,254,unchecked (provisional),100.0
+2026-12-09,26074,blackrock_lock,45.92,254,unchecked (provisional),100.0
+2026-12-10,26074,blackrock_lock,45.92,254,unchecked (provisional),100.0
+2026-12-11,26074,blackrock_lock,45.91,254,unchecked (provisional),100.0
+2026-12-12,26074,blackrock_lock,45.9,254,unchecked (provisional),100.0
+2026-12-13,26074,blackrock_lock,45.91,254,unchecked (provisional),41.67
 1990-11-28,26108,boyle_abbey,49.51,31,inspected,92.3
 1990-11-29,26108,boyle_abbey,49.48,31,inspected,100.0
 1990-11-30,26108,boyle_abbey,49.45,31,inspected,100.0
@@ -20632,7 +20639,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26108,boyle_abbey,49.54,254,unchecked (provisional),100.0
 2026-12-04,26108,boyle_abbey,49.57,254,unchecked (provisional),100.0
 2026-12-05,26108,boyle_abbey,49.57,254,unchecked (provisional),100.0
-2026-12-06,26108,boyle_abbey,49.56,254,unchecked (provisional),41.67
+2026-12-06,26108,boyle_abbey,49.55,254,unchecked (provisional),100.0
+2026-12-07,26108,boyle_abbey,49.53,254,unchecked (provisional),100.0
+2026-12-08,26108,boyle_abbey,49.5,254,unchecked (provisional),100.0
+2026-12-09,26108,boyle_abbey,49.48,254,unchecked (provisional),100.0
+2026-12-10,26108,boyle_abbey,49.45,254,unchecked (provisional),100.0
+2026-12-11,26108,boyle_abbey,49.42,254,unchecked (provisional),100.0
+2026-12-12,26108,boyle_abbey,49.41,254,unchecked (provisional),100.0
+2026-12-13,26108,boyle_abbey,49.39,254,unchecked (provisional),41.67
 2004-07-29,26324,carrick,40.34,32,corrected,22.92
 2004-07-30,26324,carrick,40.34,32,corrected,100.0
 2004-07-31,26324,carrick,40.31,32,corrected,100.0
@@ -28575,7 +28589,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26324,carrick,40.9,254,unchecked (provisional),100.0
 2026-12-04,26324,carrick,40.91,254,unchecked (provisional),100.0
 2026-12-05,26324,carrick,40.91,254,unchecked (provisional),100.0
-2026-12-06,26324,carrick,40.9,254,unchecked (provisional),38.55
+2026-12-06,26324,carrick,40.9,254,unchecked (provisional),100.0
+2026-12-07,26324,carrick,40.87,254,unchecked (provisional),100.0
+2026-12-08,26324,carrick,40.84,254,unchecked (provisional),100.0
+2026-12-09,26324,carrick,40.8,254,unchecked (provisional),100.0
+2026-12-10,26324,carrick,40.77,254,unchecked (provisional),100.0
+2026-12-11,26324,carrick,40.73,254,unchecked (provisional),100.0
+2026-12-12,26324,carrick,40.71,254,unchecked (provisional),100.0
+2026-12-13,26324,carrick,40.69,254,unchecked (provisional),39.59
 2005-06-14,26085,jamestown,40.16,31,inspected,40.63
 2005-06-15,26085,jamestown,40.16,31,inspected,100.0
 2005-06-16,26085,jamestown,40.16,31,inspected,100.0
@@ -35991,7 +36012,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26085,jamestown,40.69,254,unchecked (provisional),100.0
 2026-12-04,26085,jamestown,40.7,254,unchecked (provisional),100.0
 2026-12-05,26085,jamestown,40.7,254,unchecked (provisional),100.0
-2026-12-06,26085,jamestown,40.69,254,unchecked (provisional),41.67
+2026-12-06,26085,jamestown,40.69,254,unchecked (provisional),100.0
+2026-12-07,26085,jamestown,40.67,254,unchecked (provisional),100.0
+2026-12-08,26085,jamestown,40.64,254,unchecked (provisional),100.0
+2026-12-09,26085,jamestown,40.61,254,unchecked (provisional),100.0
+2026-12-10,26085,jamestown,40.58,254,unchecked (provisional),100.0
+2026-12-11,26085,jamestown,40.54,254,unchecked (provisional),100.0
+2026-12-12,26085,jamestown,40.52,254,unchecked (provisional),100.0
+2026-12-13,26085,jamestown,40.51,254,unchecked (provisional),40.63
 2021-07-05,26359,jamestown_weir_us,40.23,31,inspected,59.38
 2021-07-06,26359,jamestown_weir_us,40.17,31,inspected,100.0
 2021-07-07,26359,jamestown_weir_us,40.15,31,inspected,100.0
@@ -37959,7 +37987,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26359,jamestown_weir_us,40.01,254,unchecked (provisional),100.0
 2026-12-04,26359,jamestown_weir_us,40.02,254,unchecked (provisional),100.0
 2026-12-05,26359,jamestown_weir_us,40.02,254,unchecked (provisional),100.0
-2026-12-06,26359,jamestown_weir_us,40.02,254,unchecked (provisional),41.67
+2026-12-06,26359,jamestown_weir_us,40.01,254,unchecked (provisional),100.0
+2026-12-07,26359,jamestown_weir_us,40.0,254,unchecked (provisional),100.0
+2026-12-08,26359,jamestown_weir_us,39.97,254,unchecked (provisional),100.0
+2026-12-09,26359,jamestown_weir_us,39.94,254,unchecked (provisional),100.0
+2026-12-10,26359,jamestown_weir_us,39.9,254,unchecked (provisional),100.0
+2026-12-11,26359,jamestown_weir_us,39.87,254,unchecked (provisional),100.0
+2026-12-12,26359,jamestown_weir_us,39.84,254,unchecked (provisional),100.0
+2026-12-13,26359,jamestown_weir_us,39.83,254,unchecked (provisional),40.63
 2021-07-05,26401,jamestown_weir_ds,38.8,254,unchecked (provisional),47.92
 2021-07-06,26401,jamestown_weir_ds,38.88,32,corrected,100.0
 2021-07-07,26401,jamestown_weir_ds,38.81,32,corrected,100.0
@@ -39928,7 +39963,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26401,jamestown_weir_ds,39.89,254,unchecked (provisional),100.0
 2026-12-04,26401,jamestown_weir_ds,39.9,254,unchecked (provisional),100.0
 2026-12-05,26401,jamestown_weir_ds,39.9,254,unchecked (provisional),100.0
-2026-12-06,26401,jamestown_weir_ds,39.9,254,unchecked (provisional),41.67
+2026-12-06,26401,jamestown_weir_ds,39.9,254,unchecked (provisional),100.0
+2026-12-07,26401,jamestown_weir_ds,39.88,254,unchecked (provisional),100.0
+2026-12-08,26401,jamestown_weir_ds,39.86,254,unchecked (provisional),100.0
+2026-12-09,26401,jamestown_weir_ds,39.82,254,unchecked (provisional),100.0
+2026-12-10,26401,jamestown_weir_ds,39.79,254,unchecked (provisional),100.0
+2026-12-11,26401,jamestown_weir_ds,39.76,254,unchecked (provisional),100.0
+2026-12-12,26401,jamestown_weir_ds,39.73,254,unchecked (provisional),100.0
+2026-12-13,26401,jamestown_weir_ds,39.72,254,unchecked (provisional),40.63
 2007-07-05,26089,drumsna,38.44,31,inspected,40.63
 2007-07-06,26089,drumsna,38.46,31,inspected,100.0
 2007-07-07,26089,drumsna,38.47,31,inspected,100.0
@@ -46976,7 +47018,13 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26089,drumsna,38.89,254,unchecked (provisional),100.0
 2026-12-04,26089,drumsna,38.94,254,unchecked (provisional),100.0
 2026-12-05,26089,drumsna,38.96,254,unchecked (provisional),100.0
-2026-12-06,26089,drumsna,38.97,254,unchecked (provisional),40.63
+2026-12-06,26089,drumsna,38.97,254,unchecked (provisional),100.0
+2026-12-07,26089,drumsna,38.97,254,unchecked (provisional),100.0
+2026-12-08,26089,drumsna,38.96,254,unchecked (provisional),60.42
+2026-12-09,26089,drumsna,38.94,254,unchecked (provisional),87.5
+2026-12-10,26089,drumsna,38.9,254,unchecked (provisional),46.88
+2026-12-11,26089,drumsna,38.88,254,unchecked (provisional),52.09
+2026-12-12,26089,drumsna,38.86,254,unchecked (provisional),87.5
 2001-10-04,26093,derry_bay,34.96,31,inspected,58.34
 2001-10-05,26093,derry_bay,34.98,31,inspected,100.0
 2001-10-06,26093,derry_bay,35.01,31,inspected,100.0
@@ -55737,7 +55785,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26093,derry_bay,35.44,254,unchecked (provisional),100.0
 2026-12-04,26093,derry_bay,35.45,254,unchecked (provisional),100.0
 2026-12-05,26093,derry_bay,35.47,254,unchecked (provisional),100.0
-2026-12-06,26093,derry_bay,35.47,254,unchecked (provisional),40.63
+2026-12-06,26093,derry_bay,35.48,254,unchecked (provisional),100.0
+2026-12-07,26093,derry_bay,35.48,254,unchecked (provisional),100.0
+2026-12-08,26093,derry_bay,35.48,254,unchecked (provisional),100.0
+2026-12-09,26093,derry_bay,35.48,254,unchecked (provisional),100.0
+2026-12-10,26093,derry_bay,35.48,254,unchecked (provisional),100.0
+2026-12-11,26093,derry_bay,35.47,254,unchecked (provisional),100.0
+2026-12-12,26093,derry_bay,35.47,254,unchecked (provisional),100.0
+2026-12-13,26093,derry_bay,35.46,254,unchecked (provisional),40.63
 2002-02-24,26088,hodsons_bay,36.07,31,inspected,47.92
 2002-02-25,26088,hodsons_bay,36.07,31,inspected,100.0
 2002-02-26,26088,hodsons_bay,36.1,31,inspected,100.0
@@ -62752,7 +62807,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26088,hodsons_bay,35.42,254,unchecked (provisional),100.0
 2026-12-04,26088,hodsons_bay,35.43,254,unchecked (provisional),100.0
 2026-12-05,26088,hodsons_bay,35.45,254,unchecked (provisional),100.0
-2026-12-06,26088,hodsons_bay,35.46,254,unchecked (provisional),41.67
+2026-12-06,26088,hodsons_bay,35.46,254,unchecked (provisional),100.0
+2026-12-07,26088,hodsons_bay,35.46,254,unchecked (provisional),100.0
+2026-12-08,26088,hodsons_bay,35.46,254,unchecked (provisional),100.0
+2026-12-09,26088,hodsons_bay,35.46,254,unchecked (provisional),100.0
+2026-12-10,26088,hodsons_bay,35.46,254,unchecked (provisional),100.0
+2026-12-11,26088,hodsons_bay,35.45,254,unchecked (provisional),100.0
+2026-12-12,26088,hodsons_bay,35.44,254,unchecked (provisional),100.0
+2026-12-13,26088,hodsons_bay,35.44,254,unchecked (provisional),40.63
 2003-10-20,26333,athlone_weir_us,34.36,31,inspected,48.96
 2003-10-21,26333,athlone_weir_us,34.35,31,inspected,100.0
 2003-10-22,26333,athlone_weir_us,34.36,31,inspected,100.0
@@ -71050,7 +71112,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26333,athlone_weir_us,35.22,254,unchecked (provisional),100.0
 2026-12-04,26333,athlone_weir_us,35.23,254,unchecked (provisional),100.0
 2026-12-05,26333,athlone_weir_us,35.24,254,unchecked (provisional),100.0
-2026-12-06,26333,athlone_weir_us,35.25,254,unchecked (provisional),38.55
+2026-12-06,26333,athlone_weir_us,35.25,254,unchecked (provisional),100.0
+2026-12-07,26333,athlone_weir_us,35.25,254,unchecked (provisional),100.0
+2026-12-08,26333,athlone_weir_us,35.25,254,unchecked (provisional),100.0
+2026-12-09,26333,athlone_weir_us,35.25,254,unchecked (provisional),100.0
+2026-12-10,26333,athlone_weir_us,35.25,254,unchecked (provisional),100.0
+2026-12-11,26333,athlone_weir_us,35.24,254,unchecked (provisional),100.0
+2026-12-12,26333,athlone_weir_us,35.24,254,unchecked (provisional),100.0
+2026-12-13,26333,athlone_weir_us,35.24,254,unchecked (provisional),39.59
 2007-01-01,26027,athlone,35.367,31,inspected,
 2007-01-02,26027,athlone,35.354,31,inspected,
 2007-01-03,26027,athlone,35.381,31,inspected,
@@ -78273,7 +78342,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26027,athlone,34.484,254,unchecked (provisional),
 2026-12-04,26027,athlone,34.544,254,unchecked (provisional),
 2026-12-05,26027,athlone,34.599,254,unchecked (provisional),
-2026-12-06,26027,athlone,34.631,254,unchecked (provisional),
+2026-12-06,26027,athlone,34.643,254,unchecked (provisional),
+2026-12-07,26027,athlone,34.67,254,unchecked (provisional),
+2026-12-08,26027,athlone,34.684,254,unchecked (provisional),
+2026-12-09,26027,athlone,34.684,254,unchecked (provisional),
+2026-12-10,26027,athlone,34.67,254,unchecked (provisional),
+2026-12-11,26027,athlone,34.632,254,unchecked (provisional),
+2026-12-12,26027,athlone,34.591,254,unchecked (provisional),
+2026-12-13,26027,athlone,34.557,254,unchecked (provisional),
 2016-12-02,26353,wops_rail_bridge,33.15,101,unreliable,37.5
 2016-12-03,26353,wops_rail_bridge,33.17,101,unreliable,100.0
 2016-12-04,26353,wops_rail_bridge,33.19,101,unreliable,100.0
@@ -81898,7 +81974,15 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-01,26353,wops_rail_bridge,33.9,254,unchecked (provisional),70.84
 2026-12-02,26353,wops_rail_bridge,33.99,254,unchecked (provisional),100.0
 2026-12-03,26353,wops_rail_bridge,34.05,254,unchecked (provisional),100.0
-2026-12-04,26353,wops_rail_bridge,34.1,254,unchecked (provisional),66.67
+2026-12-04,26353,wops_rail_bridge,34.11,254,unchecked (provisional),100.0
+2026-12-05,26353,wops_rail_bridge,34.16,254,unchecked (provisional),100.0
+2026-12-06,26353,wops_rail_bridge,34.2,254,unchecked (provisional),100.0
+2026-12-07,26353,wops_rail_bridge,34.22,254,unchecked (provisional),100.0
+2026-12-08,26353,wops_rail_bridge,34.22,254,unchecked (provisional),100.0
+2026-12-09,26353,wops_rail_bridge,34.21,254,unchecked (provisional),100.0
+2026-12-10,26353,wops_rail_bridge,34.17,254,unchecked (provisional),100.0
+2026-12-11,26353,wops_rail_bridge,34.15,254,unchecked (provisional),100.0
+2026-12-12,26353,wops_rail_bridge,34.11,254,unchecked (provisional),14.59
 1983-01-01,26028,shannonbridge,34.78,31,inspected,77.71
 1983-01-02,26028,shannonbridge,34.77,31,inspected,100.0
 1983-01-03,26028,shannonbridge,34.78,31,inspected,100.0
@@ -97743,7 +97827,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26028,shannonbridge,34.19,254,unchecked (provisional),100.0
 2026-12-04,26028,shannonbridge,34.25,254,unchecked (provisional),100.0
 2026-12-05,26028,shannonbridge,34.31,254,unchecked (provisional),100.0
-2026-12-06,26028,shannonbridge,34.34,254,unchecked (provisional),41.67
+2026-12-06,26028,shannonbridge,34.35,254,unchecked (provisional),100.0
+2026-12-07,26028,shannonbridge,34.37,254,unchecked (provisional),100.0
+2026-12-08,26028,shannonbridge,34.37,254,unchecked (provisional),100.0
+2026-12-09,26028,shannonbridge,34.36,254,unchecked (provisional),100.0
+2026-12-10,26028,shannonbridge,34.33,254,unchecked (provisional),100.0
+2026-12-11,26028,shannonbridge,34.29,254,unchecked (provisional),100.0
+2026-12-12,26028,shannonbridge,34.24,254,unchecked (provisional),100.0
+2026-12-13,26028,shannonbridge,34.2,254,unchecked (provisional),40.63
 2016-11-23,26351,derryholmes_us,33.08,31,inspected,94.8
 2016-11-24,26351,derryholmes_us,33.05,31,inspected,100.0
 2016-11-25,26351,derryholmes_us,33.02,31,inspected,100.0
@@ -101373,7 +101464,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26351,derryholmes_us,33.74,254,unchecked (provisional),100.0
 2026-12-04,26351,derryholmes_us,33.79,254,unchecked (provisional),100.0
 2026-12-05,26351,derryholmes_us,33.84,254,unchecked (provisional),100.0
-2026-12-06,26351,derryholmes_us,33.86,254,unchecked (provisional),38.55
+2026-12-06,26351,derryholmes_us,33.87,254,unchecked (provisional),100.0
+2026-12-07,26351,derryholmes_us,33.89,254,unchecked (provisional),100.0
+2026-12-08,26351,derryholmes_us,33.9,254,unchecked (provisional),100.0
+2026-12-09,26351,derryholmes_us,33.89,254,unchecked (provisional),100.0
+2026-12-10,26351,derryholmes_us,33.87,254,unchecked (provisional),100.0
+2026-12-11,26351,derryholmes_us,33.83,254,unchecked (provisional),100.0
+2026-12-12,26351,derryholmes_us,33.78,254,unchecked (provisional),100.0
+2026-12-13,26351,derryholmes_us,33.74,254,unchecked (provisional),39.59
 2016-11-23,26352,derryholmes_ds,32.97,254,unchecked (provisional),36.46
 2016-11-24,26352,derryholmes_ds,32.95,254,unchecked (provisional),96.88
 2016-11-25,26352,derryholmes_ds,32.92,31,inspected,100.0
@@ -105039,7 +105137,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26352,derryholmes_ds,33.62,254,unchecked (provisional),100.0
 2026-12-04,26352,derryholmes_ds,33.66,254,unchecked (provisional),100.0
 2026-12-05,26352,derryholmes_ds,33.71,254,unchecked (provisional),100.0
-2026-12-06,26352,derryholmes_ds,33.73,254,unchecked (provisional),41.67
+2026-12-06,26352,derryholmes_ds,33.74,254,unchecked (provisional),100.0
+2026-12-07,26352,derryholmes_ds,33.76,254,unchecked (provisional),100.0
+2026-12-08,26352,derryholmes_ds,33.77,254,unchecked (provisional),100.0
+2026-12-09,26352,derryholmes_ds,33.76,254,unchecked (provisional),100.0
+2026-12-10,26352,derryholmes_ds,33.74,254,unchecked (provisional),100.0
+2026-12-11,26352,derryholmes_ds,33.7,254,unchecked (provisional),100.0
+2026-12-12,26352,derryholmes_ds,33.66,254,unchecked (provisional),100.0
+2026-12-13,26352,derryholmes_ds,33.62,254,unchecked (provisional),40.63
 1989-01-02,25017,banagher,33.28,31,inspected,62.5
 1989-01-03,25017,banagher,33.17,31,inspected,100.0
 1989-01-04,25017,banagher,33.09,31,inspected,100.0
@@ -118768,7 +118873,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,25017,banagher,33.15,254,unchecked (provisional),100.0
 2026-12-04,25017,banagher,33.18,254,unchecked (provisional),100.0
 2026-12-05,25017,banagher,33.22,254,unchecked (provisional),100.0
-2026-12-06,25017,banagher,33.24,254,unchecked (provisional),38.55
+2026-12-06,25017,banagher,33.25,254,unchecked (provisional),100.0
+2026-12-07,25017,banagher,33.27,254,unchecked (provisional),100.0
+2026-12-08,25017,banagher,33.27,254,unchecked (provisional),100.0
+2026-12-09,25017,banagher,33.26,254,unchecked (provisional),100.0
+2026-12-10,25017,banagher,33.25,254,unchecked (provisional),100.0
+2026-12-11,25017,banagher,33.22,254,unchecked (provisional),100.0
+2026-12-12,25017,banagher,33.18,254,unchecked (provisional),100.0
+2026-12-13,25017,banagher,33.15,254,unchecked (provisional),39.59
 2003-12-30,25056,meelick_weir_us,31.95,31,inspected,85.5
 2003-12-31,25056,meelick_weir_us,31.94,31,inspected,100.0
 2004-01-01,25056,meelick_weir_us,32.01,31,inspected,100.0
@@ -126993,7 +127105,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,25056,meelick_weir_us,31.98,254,unchecked (provisional),100.0
 2026-12-04,25056,meelick_weir_us,32.0,254,unchecked (provisional),100.0
 2026-12-05,25056,meelick_weir_us,32.02,254,unchecked (provisional),100.0
-2026-12-06,25056,meelick_weir_us,32.04,254,unchecked (provisional),38.55
+2026-12-06,25056,meelick_weir_us,32.05,254,unchecked (provisional),100.0
+2026-12-07,25056,meelick_weir_us,32.06,254,unchecked (provisional),100.0
+2026-12-08,25056,meelick_weir_us,32.06,254,unchecked (provisional),100.0
+2026-12-09,25056,meelick_weir_us,32.06,254,unchecked (provisional),100.0
+2026-12-10,25056,meelick_weir_us,32.05,254,unchecked (provisional),100.0
+2026-12-11,25056,meelick_weir_us,32.03,254,unchecked (provisional),100.0
+2026-12-12,25056,meelick_weir_us,32.0,254,unchecked (provisional),100.0
+2026-12-13,25056,meelick_weir_us,31.98,254,unchecked (provisional),39.59
 2007-09-20,25058,victoria_lock,32.39,31,inspected,68.75
 2007-09-21,25058,victoria_lock,32.38,31,inspected,100.0
 2007-09-22,25058,victoria_lock,32.36,31,inspected,100.0
@@ -136602,7 +136721,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26356,raherbeg_rail_bridge,34.19,254,unchecked (provisional),100.0
 2026-12-04,26356,raherbeg_rail_bridge,34.25,254,unchecked (provisional),100.0
 2026-12-05,26356,raherbeg_rail_bridge,34.31,254,unchecked (provisional),100.0
-2026-12-06,26356,raherbeg_rail_bridge,34.34,254,unchecked (provisional),40.63
+2026-12-06,26356,raherbeg_rail_bridge,34.35,254,unchecked (provisional),100.0
+2026-12-07,26356,raherbeg_rail_bridge,34.37,254,unchecked (provisional),100.0
+2026-12-08,26356,raherbeg_rail_bridge,34.37,254,unchecked (provisional),100.0
+2026-12-09,26356,raherbeg_rail_bridge,34.35,254,unchecked (provisional),100.0
+2026-12-10,26356,raherbeg_rail_bridge,34.3,254,unchecked (provisional),100.0
+2026-12-11,26356,raherbeg_rail_bridge,34.27,254,unchecked (provisional),100.0
+2026-12-12,26356,raherbeg_rail_bridge,34.21,254,unchecked (provisional),100.0
+2026-12-13,26356,raherbeg_rail_bridge,34.18,254,unchecked (provisional),41.67
 2020-07-02,26354,ballinasloe_town,35.08,254,unchecked (provisional),50.0
 2020-07-03,26354,ballinasloe_town,35.07,254,unchecked (provisional),98.96
 2020-07-04,26354,ballinasloe_town,35.04,254,unchecked (provisional),97.92
@@ -138951,7 +139077,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26354,ballinasloe_town,36.1,254,unchecked (provisional),100.0
 2026-12-04,26354,ballinasloe_town,36.19,254,unchecked (provisional),100.0
 2026-12-05,26354,ballinasloe_town,36.24,254,unchecked (provisional),100.0
-2026-12-06,26354,ballinasloe_town,36.25,254,unchecked (provisional),38.55
+2026-12-06,26354,ballinasloe_town,36.25,254,unchecked (provisional),100.0
+2026-12-07,26354,ballinasloe_town,36.21,254,unchecked (provisional),100.0
+2026-12-08,26354,ballinasloe_town,36.14,254,unchecked (provisional),100.0
+2026-12-09,26354,ballinasloe_town,36.02,254,unchecked (provisional),100.0
+2026-12-10,26354,ballinasloe_town,35.87,254,unchecked (provisional),100.0
+2026-12-11,26354,ballinasloe_town,35.71,254,unchecked (provisional),100.0
+2026-12-12,26354,ballinasloe_town,35.57,254,unchecked (provisional),100.0
+2026-12-13,26354,ballinasloe_town,35.52,254,unchecked (provisional),39.59
 2019-06-26,26355,ballinasloe_old_channel,35.87,31,inspected,31.25
 2019-06-27,26355,ballinasloe_old_channel,35.87,31,inspected,100.0
 2019-06-28,26355,ballinasloe_old_channel,35.87,31,inspected,100.0
@@ -141665,7 +141798,14 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,26355,ballinasloe_old_channel,36.17,254,unchecked (provisional),100.0
 2026-12-04,26355,ballinasloe_old_channel,36.31,254,unchecked (provisional),100.0
 2026-12-05,26355,ballinasloe_old_channel,36.38,254,unchecked (provisional),100.0
-2026-12-06,26355,ballinasloe_old_channel,36.39,254,unchecked (provisional),41.67
+2026-12-06,26355,ballinasloe_old_channel,36.38,254,unchecked (provisional),100.0
+2026-12-07,26355,ballinasloe_old_channel,36.33,254,unchecked (provisional),100.0
+2026-12-08,26355,ballinasloe_old_channel,36.22,254,unchecked (provisional),100.0
+2026-12-09,26355,ballinasloe_old_channel,36.08,254,unchecked (provisional),100.0
+2026-12-10,26355,ballinasloe_old_channel,35.97,254,unchecked (provisional),100.0
+2026-12-11,26355,ballinasloe_old_channel,35.91,254,unchecked (provisional),100.0
+2026-12-12,26355,ballinasloe_old_channel,35.9,254,unchecked (provisional),100.0
+2026-12-13,26355,ballinasloe_old_channel,35.9,254,unchecked (provisional),40.63
 2023-05-22,25341,portumna,30.78,254,unchecked (provisional),35.42
 2023-05-23,25341,portumna,30.79,254,unchecked (provisional),100.0
 2023-05-24,25341,portumna,30.77,31,inspected,100.0
@@ -142954,4 +143094,11 @@ date,station_no,station,level_m,quality,quality_meaning,day_coverage_pct
 2026-12-03,25341,portumna,30.72,254,unchecked (provisional),100.0
 2026-12-04,25341,portumna,30.72,254,unchecked (provisional),100.0
 2026-12-05,25341,portumna,30.71,254,unchecked (provisional),100.0
-2026-12-06,25341,portumna,30.71,254,unchecked (provisional),41.67
+2026-12-06,25341,portumna,30.71,254,unchecked (provisional),100.0
+2026-12-07,25341,portumna,30.72,254,unchecked (provisional),100.0
+2026-12-08,25341,portumna,30.73,254,unchecked (provisional),100.0
+2026-12-09,25341,portumna,30.74,254,unchecked (provisional),100.0
+2026-12-10,25341,portumna,30.74,254,unchecked (provisional),100.0
+2026-12-11,25341,portumna,30.72,254,unchecked (provisional),100.0
+2026-12-12,25341,portumna,30.71,254,unchecked (provisional),100.0
+2026-12-13,25341,portumna,30.69,254,unchecked (provisional),40.63
