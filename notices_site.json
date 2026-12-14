@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-14T10:50:33Z",
+"checked": "2026-12-14T11:50:38Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -32,28 +32,6 @@
 "listed": true,
 "shannon": false,
 "kind": "restriction"
-},
-{
-"no": "118",
-"year": "2026",
-"update": true,
-"special": false,
-"title": "Update to Marine Notice No. 118 of 2026",
-"heading": "Shannon Navigation Roosky Bridge Operational",
-"posted": "2026-11-06",
-"url": "https://www.waterwaysireland.org/news/update-to-marine-notice-no-118-of-2026",
-"detail": "Shannon Navigation Roosky Bridge Operational Posted: 06/11/2026",
-"firstSeen": "2026-11-03T23:03:53Z",
-"changed": "2026-11-06T16:08:11Z",
-"baseline": true,
-"text": "Waterways Ireland advises masters of vessels that repairs to Roosky Bridge have been successfully completed and the bridge has returned to normal operation in accordance with winter operating hours.\n\nWaterways Ireland thanks its customers for their patience and understanding.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
-"textHash": "b0187e356f74f99f",
-"textAt": "2026-12-13T15:51:13Z",
-"textTried": "2026-12-13T15:51:13Z",
-"pageHeading": "Shannon Navigation Roosky Bridge Operational",
-"listed": true,
-"shannon": true,
-"kind": "relief"
 },
 {
 "no": "112",
@@ -191,10 +169,34 @@
 "listed": true,
 "shannon": true,
 "kind": ""
+},
+{
+"no": "118",
+"year": "2026",
+"update": true,
+"special": false,
+"title": "Update to Marine Notice No. 118 of 2026",
+"heading": "Shannon Navigation Roosky Bridge Operational",
+"posted": "2026-11-06",
+"url": "https://www.waterwaysireland.org/news/update-to-marine-notice-no-118-of-2026",
+"detail": "Shannon Navigation Roosky Bridge Operational Posted: 06/11/2026",
+"firstSeen": "2026-11-03T23:03:53Z",
+"changed": "2026-11-06T16:08:11Z",
+"baseline": true,
+"text": "Waterways Ireland advises masters of vessels that repairs to Roosky Bridge have been successfully completed and the bridge has returned to normal operation in accordance with winter operating hours.\n\nWaterways Ireland thanks its customers for their patience and understanding.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
+"textHash": "b0187e356f74f99f",
+"textAt": "2026-12-13T15:51:13Z",
+"textTried": "2026-12-13T15:51:13Z",
+"pageHeading": "Shannon Navigation Roosky Bridge Operational",
+"listed": false,
+"shannon": true,
+"kind": "relief",
+"missed": 1,
+"missedSince": "2026-12-14T11:50:38Z"
 }
 ],
-"lastGood": "2026-12-14T10:50:33Z",
-"count": 10,
+"lastGood": "2026-12-14T11:50:38Z",
+"count": 9,
 "liveNote": true,
 "ok": true
 }
