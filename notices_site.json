@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2026-12-18T15:51:18Z",
+"checked": "2026-12-18T16:51:23Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -171,8 +171,8 @@
 "kind": ""
 }
 ],
-"lastGood": "2026-12-18T14:51:13Z",
+"lastGood": "2026-12-18T16:51:23Z",
 "count": 9,
-"ok": false,
-"error": "<urlopen error timed out>"
+"liveNote": true,
+"ok": true
 }
