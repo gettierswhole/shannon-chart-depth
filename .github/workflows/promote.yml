@@ -1,0 +1,47 @@
+name: Promote preview
+# Makes the checked preview the live page. Started by hand only: on GitHub, Actions > Promote preview > Run workflow.
+# Builds index.html and the two test layouts from tools/source.html (the private page as the sync last copied it),
+# runs the same checks as "Check preview" on all three, and pushes only if every check passes.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: promote
+  cancel-in-progress: false
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install the headless browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Build, check and push
+        run: |
+          git config user.name "promote-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/build_public.py tools/source.html index.html
+            python3 tools/build_tests.py index.html .
+            python3 tools/check_page.py . index.html test/trim/index.html test/plain/index.html
+            node tools/check_render.js . shots "" test/trim/ test/plain/
+            git add index.html test/trim/index.html test/plain/index.html
+            if git diff --cached --quiet; then echo "The live page already matches the preview"; exit 0; fi
+            git commit -q -m "Promote preview to the live page"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots/
+          retention-days: 14

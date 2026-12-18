@@ -2,12 +2,13 @@
 # The copy reads its live data from small files beside it (made from data.json by tools/slim_data.py)
 # instead of the artifact database.
 # JS and CSS are minified (rjsmin + basic CSS strip) to reduce the gzipped page size.
-import sys, re
+import sys, os, re
+# The minifier is kept beside this script (tools/rjsmin.py). Stop rather than build an unminified page without a word.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
     import rjsmin
-    _have_rjsmin = True
 except ImportError:
-    _have_rjsmin = False
+    sys.exit("build_public.py: rjsmin not found beside this script; page not built")
 
 src, out = sys.argv[1], sys.argv[2]
 h = open(src).read()
@@ -119,7 +120,10 @@ shim = r'''<script>
   if ("serviceWorker" in navigator) { try { navigator.serviceWorker.register(BASE + "sw.js"); } catch (e) {} }
 })();
 </script>
-<style>.rate-you, .rate-gap, .scorecard { display: none !important; }</style>
+<style>.rate-you, .rate-gap, .scorecard { display: none !important; }
+/* The private page's frame hides every [hidden] element. Its <head> is dropped above, so keep the same rule here,
+   or a row the page hides shows on the public copy (the empty Athlone row of 2 Dec 2026). */
+[hidden]:not([hidden=until-found i]) { display: none !important; }</style>
 '''
 # The public copy goes by its own name. The source page's name stays in a comment, which the sync task checks for.
 import re
@@ -132,10 +136,9 @@ h = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta n
      '<meta name="description" content="Live Shannon water levels against CSIG chart datum, with lake forecasts, lock times, marine notices and places to eat ashore.">\n'
      '</head>\n<body>\n' + h + '\n</body>\n</html>\n')
 # Minify inline JS and CSS to reduce gzipped page size (~8-9 kB gz saving).
-if _have_rjsmin:
-    def _min_script(m):
-        return '<script>' + rjsmin.jsmin(m.group(1)) + '</script>'
-    h = re.sub(r'<script>(.*?)</script>', _min_script, h, flags=re.S)
+def _min_script(m):
+    return '<script>' + rjsmin.jsmin(m.group(1)) + '</script>'
+h = re.sub(r'<script>(.*?)</script>', _min_script, h, flags=re.S)
 # Basic CSS: strip comments and collapse whitespace (saves ~1 kB gz).
 def _min_style(m):
     css = re.sub(r'/\*.*?\*/', '', m.group(1), flags=re.S)
