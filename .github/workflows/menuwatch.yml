@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: "40 4 * * 3"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/menuwatch.yml", "tools/menu_watch.py"]
 permissions:
   contents: write
 concurrency:
