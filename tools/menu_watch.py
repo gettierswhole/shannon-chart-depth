@@ -19,7 +19,7 @@ from urllib.parse import urljoin, urlparse, urldefrag
 UA = "ShannonChartDepth-menuwatch/1.0 (+https://leehughes.ie)"
 OFFSITE = ("facebook.com", "instagram.com", "google.", "goo.gl", "just-eat", "deliveroo", "ubereats", "tripadvisor",
            "dishcult", "opentable", "resdiary", "bookatable", "sevenrooms", "vuyo", "flipdish", "foodinn", "buyfood",
-           "everdish", "wanderlog", "ireland-guide", "youtube", "tiktok", "twitter", "x.com", "linkedin", "wa.me")
+           "everdish", "wanderlog", "ireland-guide", "visitwestmeath", "discoverireland", "fernhill.ie", "thelandmarkhotel.com/christmas", "youtube", "tiktok", "twitter", "x.com", "linkedin", "wa.me")
 MENU_WORD = re.compile(r"menu|food|lunch|dinner|breakfast|brunch|carvery|takeaway|take-away|eat|dining|kitchen|"
                        r"sunday|evening|a-la-carte|carte|specials|bar-food|barfood|order", re.I)
 SKIP_WORD = re.compile(r"privacy|cookie|terms|gift|voucher|career|job|wedding|room|spa|accommodation|login|cart|"
@@ -112,19 +112,25 @@ def fingerprint(r):
     return "html", hashlib.sha256(text.encode()).hexdigest(), None, p.links
 
 
-def menu_links(base, links, site):
+def menu_links(base, links, site, card):
+    """Menu-like links: a PDF, or an address or link text that says "menu". Same site, no query strings
+    (language copies), not a sub-page of a menu page already on the card."""
     out = {}
+    prefixes = [c.rstrip("/") + "/" for c in card if not c.lower().endswith(".pdf")]
     for href, txt in links:
         if not href or SKIP_WORD.search(href): continue
         u = urldefrag(urljoin(base, href))[0]
-        if not u.startswith("http"): continue
-        same = urlparse(u).netloc.replace("www.", "") == site
-        pdf = u.lower().split("?")[0].endswith(".pdf")
-        if not (same or pdf): continue
-        if pdf or MENU_WORD.search(urlparse(u).path) or MENU_WORD.search(txt or ""):
-            if SKIP_WORD.search(txt or ""): continue
-            out[u] = (txt or "")[:80]
-    return out
+        if not u.startswith("http") or "?" in u: continue
+        if urlparse(u).netloc.replace("www.", "") != site: continue
+        path = urlparse(u).path.lower()
+        pdf = path.endswith(".pdf")
+        t = (txt or "").lower()
+        if not (("menu" in path or "menu" in t) and not t.startswith("close")) and not (pdf and MENU_WORD.search(path + " " + t)):
+            continue
+        if SKIP_WORD.search(t) or path in ("", "/"): continue
+        if any(u.startswith(p) for p in prefixes): continue
+        out[u] = (txt or "")[:80]
+    return dict(list(out.items())[:10])
 
 
 def main():
@@ -173,16 +179,16 @@ def main():
                     pages[home] = fingerprint(r)[3]
             cands = {}
             for base, links in list(pages.items()):
-                cands.update(menu_links(base, links, site))
+                cands.update(menu_links(base, links, site, on_card))
             # one level down: a menu page found on the home page may list the PDFs
-            for u in list(cands)[:4]:
+            for u in [c for c in cands if not c.lower().endswith('.pdf')][:3]:
                 if budget <= 0 or u in pages or u.lower().split("?")[0].endswith(".pdf"): continue
                 budget -= 1
                 r = fetch(u)
                 if r["status"] == 200:
                     links = fingerprint(r)[3]
                     pages[u] = links
-                    cands.update(menu_links(u, links, site))
+                    cands.update(menu_links(u, links, site, on_card))
             for u, txt in cands.items():
                 if u in on_card or u.rstrip("/") in {x.rstrip("/") for x in on_card}: continue
                 f = state["found"].setdefault(u, {"firstSeen": now, "venue": v["id"]})
