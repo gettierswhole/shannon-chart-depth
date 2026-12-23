@@ -2755,7 +2755,7 @@
         if (data.checked) ree.foodChecked = data.checked;
         render();
       }, function () {});
-      // Provisions (trial): one record per stretch. Drawn only where a record exists.
+      // Provisions (trial): one record per stretch, private page only. The public copy has no such record, so it draws nothing.
       ["derg", "mid", "ree", "key"].forEach(function (rid) {
         db.doc("provisions/" + rid).onSnapshot(function (snap) {
           var rr = byId(rid); if (!rr) return;
