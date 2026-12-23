@@ -1,7 +1,15 @@
 {
- "at": "2026-12-20T23:19:45Z",
- "venues": 78,
+ "at": "2026-12-23T11:49:11Z",
+ "venues": 157,
  "changed": [
+  {
+   "venue": "ChIJZXo8KpOeXEgR9xXlJGzreEU",
+   "name": "Flanagan's on the Lake",
+   "stretch": "derg",
+   "label": "Website",
+   "url": "https://flanagansonthelake.ie/",
+   "kind": "html"
+  },
   {
    "venue": "ChIJuVPpGz9JXEgRjxnE53C8ZVs",
    "name": "Al Mezza (Lebanese)",
@@ -71,6 +79,16 @@
    "pdf": false
   },
   {
+   "venue": "ChIJZVzjSbOfXEgRRZVm6UR4Fcs",
+   "name": "Yum Yum Pizza",
+   "stretch": "derg",
+   "url": "https://www.yumyumpizza.ie/menu",
+   "text": "Order online",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
    "venue": "ChIJUR88Su2eXEgR1jXPdKG_6Xk",
    "name": "Tuscany Bistro",
    "stretch": "derg",
@@ -108,6 +126,16 @@
    "text": "Folder: Menus",
    "urlDate": null,
    "firstSeen": "2026-12-20T23:05:18Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJ_Rs_s6eEXEgRw8-RMoMAngo",
+   "name": "Snug Pizzeria",
+   "stretch": "derg",
+   "url": "https://thesnugpizzeria.wixsite.com/home/menu",
+   "text": "MENU",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "pdf": false
   },
   {
@@ -311,6 +339,26 @@
    "pdf": true
   },
   {
+   "venue": "ChIJ65AD7tFpXEgR8OFZryYywfw",
+   "name": "The Bread Basket",
+   "stretch": "mid",
+   "url": "https://www.thebreadbasket.ie/uploads/BB_breakfast_menu.pdf",
+   "text": "Breakfast Menu",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJ65AD7tFpXEgR8OFZryYywfw",
+   "name": "The Bread Basket",
+   "stretch": "mid",
+   "url": "https://www.thebreadbasket.ie/uploads/BB_restaurant_menu.pdf",
+   "text": "Restaurant Menu",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
    "venue": "ChIJJbrGI85pXEgRPCW99gleaP0",
    "name": "Kariba's Restaurant & Coffee House",
    "stretch": "mid",
@@ -391,6 +439,106 @@
    "pdf": true
   },
   {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/obriens-centra-mullingar",
+   "text": "Open O'Brien's Centra Mullingar Breakfast Menu \u00b7 Burgers and Chips \u00b7 Deli Counte",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/londis---foodhall--(grocery,-deli,-off-licence,-apache-&-subway)--------------------------------------galway",
+   "text": "Open Londis - Foodhall  (Grocery, Deli, Off-Licence, Apache & Subway) Breakfast ",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/gala-longford",
+   "text": "Breakfast Deli Menu 22",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/centra-nenagh",
+   "text": "Open Centra Nenagh Breakfast Menu \u00b7 Deli Counter \u00b7 Desserts \u00b7 Home Heating \u00b7 Ice",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/supervalu-castlebar",
+   "text": "Open SuperValu Castlebar Breakfast Menu \u00b7 Butchers Menu \u00b7 Deli Counter \u00b7 Dessert",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/sites/londis-caseys-castlebar-castlebar",
+   "text": "Open Londis Caseys Castlebar Breakfast Menu \u00b7 Deli Counter \u00b7 Healthy Options \u00b7 H",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/brand/apache-pizza",
+   "text": "8 locations Apache Pizza Apache Pizza is an Irish-owned pizza delivery company, ",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJhdgMmQpJXEgRP_AkXngWVkQ",
+   "name": "Danny's Fish & Chips",
+   "stretch": "mid",
+   "url": "https://whatsfordinner.ie/brand/subway-eat-fresh",
+   "text": "5 locations Subway The story of the Subway brand began more than 50 years ago, c",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJxYwWaAJJXEgRJktQAn7N6xw",
+   "name": "Kin Khao Thai",
+   "stretch": "mid",
+   "url": "https://kinkhaothai.ie/wp-content/uploads/2026/12/KKT-Dinner-Menu-Nov_2026-.pdf",
+   "text": "Dine in menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJxYwWaAJJXEgRJktQAn7N6xw",
+   "name": "Kin Khao Thai",
+   "stretch": "mid",
+   "url": "https://kinkhaothai.ie/wp-content/uploads/2026/12/KKT-TA-Menu-Athlone-NOV_26.pdf",
+   "text": "Take Away menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
    "venue": "ChIJ4ytF-QRJXEgR60srl6i_3Yw",
    "name": "Savoury Fare",
    "stretch": "mid",
@@ -409,6 +557,66 @@
    "urlDate": "2026-11",
    "firstSeen": "2026-12-20T23:19:45Z",
    "pdf": true
+  },
+  {
+   "venue": "ChIJ615Zxs9JXEgRZJDRn1JHcak",
+   "name": "Spice India",
+   "stretch": "mid",
+   "url": "https://spiceindia.ie/our-menus/",
+   "text": "Explore Our Menus",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJwazj_ARJXEgR6zg7NpL9WwI",
+   "name": "Charcoal Grill",
+   "stretch": "mid",
+   "url": "https://charcoalgrillathlone.ie/menu/",
+   "text": "DISCOVER FLAVORS \u2192",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJuzDN2QRJXEgRswM4NuRgk6Q",
+   "name": "O'Hehirs Bakery & Cafe",
+   "stretch": "mid",
+   "url": "https://ohehirs.ie/product-category/cateringmenu/",
+   "text": "\u00d7",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJuzDN2QRJXEgRswM4NuRgk6Q",
+   "name": "O'Hehirs Bakery & Cafe",
+   "stretch": "mid",
+   "url": "https://ohehirs.ie/product-category/cateringmenu/sandwich-platters/",
+   "text": "Sandwich platters",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJuzDN2QRJXEgRswM4NuRgk6Q",
+   "name": "O'Hehirs Bakery & Cafe",
+   "stretch": "mid",
+   "url": "https://ohehirs.ie/product-category/cateringmenu/meals/",
+   "text": "Meals",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJlXR26QtJXEgRe4AK6TONbRE",
+   "name": "Maisies",
+   "stretch": "mid",
+   "url": "https://maisies.ie/menus/",
+   "text": "Finger Food",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
   },
   {
    "venue": "ChIJ4QX1Nv5JXEgRKBajXJGHyo8",
@@ -511,6 +719,76 @@
    "pdf": true
   },
   {
+   "venue": "ChIJ3St3d3FKXEgRgnNgkl7WIRw",
+   "name": "The Villager",
+   "stretch": "ree",
+   "url": "https://thevillager.ie/restaurant/",
+   "text": "Our menus",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJ3St3d3FKXEgRgnNgkl7WIRw",
+   "name": "The Villager",
+   "stretch": "ree",
+   "url": "https://www.thevillager.ie/wp-content/uploads/2024/01/Sample-Menu-2023.pdf",
+   "text": "Menus",
+   "urlDate": "2024-01",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJNSp3d3FKXEgRDnfFYiemmU0",
+   "name": "The Fatted Calf @ Grogan's",
+   "stretch": "ree",
+   "url": "https://www.thefattedcalf.ie/dinner-menu/dinner-menu-2/",
+   "text": "SAMPLE MENUS",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJNSp3d3FKXEgRDnfFYiemmU0",
+   "name": "The Fatted Calf @ Grogan's",
+   "stretch": "ree",
+   "url": "https://www.thefattedcalf.ie/dinner-menu/",
+   "text": "Sample Menu",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJNSp3d3FKXEgRDnfFYiemmU0",
+   "name": "The Fatted Calf @ Grogan's",
+   "stretch": "ree",
+   "url": "https://www.thefattedcalf.ie/dessert-menu/",
+   "text": "The Restaurant",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJNSp3d3FKXEgRDnfFYiemmU0",
+   "name": "The Fatted Calf @ Grogan's",
+   "stretch": "ree",
+   "url": "https://www.thefattedcalf.ie/sample-menu/december-2026-sample-set-menu/",
+   "text": "December 2026 sample set menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJgVoGISmBXkgR_Zy3K-hu48o",
+   "name": "Rooskey Brew",
+   "stretch": "key",
+   "url": "https://lyndersholidayparks.ie/rooskeybrew/",
+   "text": "Take another look at the menu \u2197",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
    "venue": "ChIJDXu1OGaAXkgRIY6iRlmpsfo",
    "name": "Cox's Steakhouse",
    "stretch": "key",
@@ -578,6 +856,16 @@
    "text": "Explore menus",
    "urlDate": null,
    "firstSeen": "2026-12-20T23:05:18Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJiws662SAXkgRiqv-Qnolj8U",
+   "name": "The Copper Still",
+   "stretch": "key",
+   "url": "https://thecopperstill.ie/restaurant/",
+   "text": "See Menu",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "pdf": false
   },
   {
@@ -771,6 +1059,116 @@
    "pdf": false
   },
   {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/carrickonshannonmenus/",
+   "text": "Menus",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/strandhill-menu/",
+   "text": "",
+   "urlDate": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": false
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2024/10/Vegan-Menu-SH-COS-Oct-24.pdf",
+   "text": "Vegan Menu",
+   "urlDate": "2024-10",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/honestly-COS-Autumn-Menu-26-18.pdf",
+   "text": "Burger Bar and Caf\u00e9 Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/December-26-Breakfast-Menu-2-1.pdf",
+   "text": "Breakfast Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2025/10/Oct-2025-COS-Drive-Thru-Menu-fl.pdf",
+   "text": "Drive thru Menu",
+   "urlDate": "2025-10",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/Seasonal-2026-Kids-Menu-1.pdf",
+   "text": "Kids Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/26-SH-lunch-Menu-Week-Day.pdf",
+   "text": "Honestly Strandhill Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/26-SH-lunch-Menu-Sundays-Holidays.pdf",
+   "text": "Sunday & Holidays Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/26-New-BreckieSH-.pdf",
+   "text": "Breakfast Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
+   "venue": "ChIJz8K1queFXkgRzaxd-p-uL08",
+   "name": "Honestly Farm Kitchen",
+   "stretch": "key",
+   "url": "https://honestlykitchen.ie/wp-content/uploads/2026/12/Seasonal-2026-Kids-Menu-1SH.pdf",
+   "text": "Kids Menu",
+   "urlDate": "2026-12",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "pdf": true
+  },
+  {
    "venue": "ChIJe9r8GquFXkgR_uHyyLdOjvU",
    "name": "The Barrelstore",
    "stretch": "key",
@@ -941,41 +1339,37 @@
    "status": "error"
   },
   {
-   "venue": "ChIJOWK2C1uFXkgREDeZJP5n6lA",
-   "name": "The Boardwalk Restaurant",
-   "stretch": "key",
-   "label": "Lunch",
-   "url": "https://www.thelandmarkhotel.com/uploads/documents/LUNCH_at_the_Boardwalk639038106966787477.pdf",
-   "status": 404
-  },
-  {
-   "venue": "ChIJOWK2C1uFXkgREDeZJP5n6lA",
-   "name": "The Boardwalk Restaurant",
-   "stretch": "key",
-   "label": "Evening",
-   "url": "https://www.thelandmarkhotel.com/uploads/documents/DINNER_at_the_Boardwalk_Jan256.pdf",
-   "status": 404
-  },
-  {
-   "venue": "ChIJOWK2C1uFXkgREDeZJP5n6lA",
-   "name": "The Boardwalk Restaurant",
-   "stretch": "key",
-   "label": "Weekend",
-   "url": "https://www.thelandmarkhotel.com/uploads/documents/WEEKENDS_at_the_Boardwalk__5_.pdf",
+   "venue": "ChIJ3X47QARJXEgR-cuACz68Sn0",
+   "name": "Savio's Takeaway",
+   "stretch": "mid",
+   "label": "Website",
+   "url": "http://www.saviostakeaway.com/",
    "status": 404
   }
  ],
  "unreadable": [
   {
-   "venue": "ChIJeW2FvadiW0gRfR43YjTuujs",
-   "name": "Nuala's, Tuamgraney",
-   "url": "http://www.nualas.ie/",
-   "status": 522
+   "venue": "ChIJobArScedXEgRS7KdBV3OoHM",
+   "name": "Spice of Life",
+   "url": "https://spiceoflifescarriff.ie/",
+   "status": 403
   },
   {
    "venue": "ChIJI5bgnHBpXEgRkwRLbmgdr8g",
    "name": "Venezia",
    "url": "https://veneziaitalian.ie/venezia-italian-ballinasloe/takeaway?scroll-to-menu=true",
+   "status": 403
+  },
+  {
+   "venue": "ChIJxQ-g6H5CXEgRdtUtRmVaYfY",
+   "name": "Creagh Pizza House",
+   "url": "https://creagh-pizzahouse.ie/",
+   "status": 403
+  },
+  {
+   "venue": "ChIJmydlaAFJXEgR0ZfzX4ZEdtQ",
+   "name": "Radisson Blu",
+   "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-athlone",
    "status": 403
   },
   {
@@ -991,15 +1385,57 @@
    "status": 403
   },
   {
+   "venue": "ChIJpwEO7wFJXEgR0GzeLg6s31I",
+   "name": "Pavarotti's",
+   "url": "https://pavarottirestaurant.ie/",
+   "status": 403
+  },
+  {
+   "venue": "ChIJnRVMSgRJXEgRNHUN-GzRyJ8",
+   "name": "Sheraton Athlone",
+   "url": "https://www.marriott.com/en-us/hotels/gwysi-sheraton-athlone-hotel/overview/",
+   "status": 403
+  },
+  {
+   "venue": "ChIJFW8rUgRJXEgR4h-bPMBi_ZM",
+   "name": "Ken's Oriental",
+   "url": "https://www.kensathlone.ie/",
+   "status": 403
+  },
+  {
+   "venue": "ChIJ5R8CAQ5JXEgRC9t3rM99F1o",
+   "name": "Golden Star",
+   "url": "https://goldenstar-athlone.ie/",
+   "status": 403
+  },
+  {
+   "venue": "ChIJgbZWn3grXEgRoOPmhElezzc",
+   "name": "Centra Termonbarry",
+   "url": "https://centra.ie/store/474",
+   "status": 403
+  },
+  {
    "venue": "ChIJbykecK2FXkgRB-XDdx2gMOY",
    "name": "Francesco's Italian Takeaway",
    "url": "https://francescosfishandchips.com/francescos/delivery?scroll-to-menu=true",
    "status": 403
   },
   {
+   "venue": "ChIJcUK0Qv-FXkgReG1QjCSbccE",
+   "name": "David's Takeaway",
+   "url": "https://davidstakeaway.com/",
+   "status": 403
+  },
+  {
    "venue": "ChIJg2zy0tuFXkgR7YJwQQky3-I",
    "name": "Square Corner",
    "url": "https://squarecorner.ie/square-corner?scroll-to-menu=true",
+   "status": 403
+  },
+  {
+   "venue": "ChIJWYucawCFXkgRJQd9puSgBtk",
+   "name": "McDonald's",
+   "url": "https://www.mcdonalds.com/ie/en-ie.html",
    "status": 403
   }
  ],
@@ -1070,8 +1506,22 @@
   "https://flanagansonthelake.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 20:40:24 GMT",
+   "lastmod": "Wed, 23 Dec 2026 07:25:35 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": "2026-12-23T11:49:11Z"
+  },
+  "http://yumyumpizza.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.riverspice.net/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://www.canton-house.ie/": {
@@ -1102,6 +1552,13 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.mariosballina.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:50:15 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.goosers.com/menu": {
    "url": null,
    "pdf": null,
@@ -1116,11 +1573,39 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.eastclarecoop.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.nualas.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://www.mckernan.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://thatsmybrew.com/": {
    "url": null,
    "pdf": null,
    "lastmod": null,
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "http://thesnugpizzeria.wixsite.com/home": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://www.berrytree.ie/": {
@@ -1156,6 +1641,13 @@
    "pdf": null,
    "lastmod": null,
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://www.ritual-lifestyle.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://www.paddysbarterryglass.com/menu.html": {
@@ -1235,6 +1727,48 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "http://www.thebreadbasket.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.shearwaterhotel.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.nicosballinasloe.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:49:52 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.gullaneshotel.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.eskimo.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.jimmypizzakebab.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Fri, 27 Mar 2026 16:32:38 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "http://www.bistro18.ie/": {
    "url": null,
    "pdf": null,
@@ -1242,10 +1776,17 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://pizzamax.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.umikitchen.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:23:04 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:52:27 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1270,24 +1811,31 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.apache.ie/stores/order-pizza-Ballinasloe": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.bacchusrestaurant.ie/menu.pdf": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:23:25 GMT",
+   "lastmod": "Mon, 21 Dec 2026 19:20:35 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
   "https://deadcentrebrewing.com/menu/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 20:01:33 GMT",
+   "lastmod": "Wed, 23 Dec 2026 02:03:34 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
   "https://deadcentrebrewing.com/bottomless-brunch-2/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 02:02:35 GMT",
+   "lastmod": "Wed, 23 Dec 2026 08:46:15 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1308,7 +1856,7 @@
   "https://www.seansbar.ie": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:23:46 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:53:14 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1340,12 +1888,26 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "http://www.pizzeriaathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://mughalirestaurantathlone.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Tue, 29 Sep 2026 13:44:40 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.almezza.ie/alacarte/": {
    "url": null,
    "pdf": null,
    "lastmod": null,
    "firstSeen": "2026-12-20T23:05:18Z",
-   "lastChanged": "2026-12-20T23:19:45Z"
+   "lastChanged": "2026-12-23T11:49:11Z"
   },
   "https://www.almezza.ie/set-mezza/": {
    "url": null,
@@ -1389,11 +1951,67 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://fourstarpizza.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 21 Dec 2026 11:39:39 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.1810steakhouse.ie/_files/ugd/9a995d_6f87eb086f10405cb65916399485d944.pdf": {
    "url": null,
    "pdf": "2026-09",
    "lastmod": "Tue, 08 Sep 2026 18:14:41 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://chefkebabathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Tue, 06 Oct 2026 13:58:20 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.lotusathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.thehungrycrowd.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:54:48 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://usushi.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.dibella.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Thu, 30 Jul 2026 13:45:47 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://whatsfordinner.ie/sites/dannys-traditional-fish-n-chips-athlone": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.kinkhaothai.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "http://www.savouryfare.ie/": {
@@ -1403,11 +2021,151 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "http://www.sohoasian.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://spiceindia.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.yourdailydose.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:25:13 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:55:35 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "http://www.quigleys.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Fri, 18 Dec 2026 13:34:45 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.namoireland.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.crunchicken.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://tokyoathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.shamrocklodgehotel.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://feedme.ie/athlone/restaurant/roma-s-pizzeria-takeaway-athlone": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.charcoalgrillathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://yakisobaathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 06 Jul 2026 08:59:41 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.whopper.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Tue, 13 Jan 2026 17:15:01 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.alfredosathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.doublyathlone.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:51:20 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.ohehirs.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.jiajia.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:56:30 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://magicochristmas.netlify.app/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.maisies.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.pianobarathlone.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://careysbar.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 21 Dec 2026 08:18:54 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://flannerys-bar-373455.webfom.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://www.wineport.ie/wp-content/uploads/2026/10/Casual-Dining-Menu.pdf": {
@@ -1434,7 +2192,7 @@
   "https://www.wineport.ie/book-a-table/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:25:26 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:57:02 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1459,6 +2217,20 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "http://www.thevillager.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 11:40:52 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.thefattedcalf.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.hodsonbayhotel.com/wp-content/uploads/2026/08/Brasserie-March-2026-UPDATED.pdf": {
    "url": "2026-08",
    "pdf": null,
@@ -1478,6 +2250,13 @@
    "pdf": null,
    "lastmod": null,
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://order.storekit.com/piosa-pizza/menu": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://tastykebab.ie/menu": {
@@ -1511,14 +2290,14 @@
   "https://keenanshotel.ie/menus/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 17:24:39 GMT",
+   "lastmod": "Wed, 23 Dec 2026 08:22:53 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
   "https://keenanshotel.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 17:24:03 GMT",
+   "lastmod": "Wed, 23 Dec 2026 08:22:56 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1527,6 +2306,13 @@
    "pdf": null,
    "lastmod": "Mon, 02 May 2022 20:12:29 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://www.lyndersholidayparks.ie/rooskeybrew": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Sat, 07 Nov 2026 17:50:37 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://coxs-steakhouse.com/lunch-menu/": {
@@ -1564,6 +2350,13 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "http://thecopperstill.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "http://www.shamhanifa.ie/": {
    "url": null,
    "pdf": null,
@@ -1571,12 +2364,47 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.thelandmarkhotel.com/media/233hsctx/lunch_at_the_boardwalk639038106966787477.pdf": {
+   "url": null,
+   "pdf": "2026-01",
+   "lastmod": "Wed, 02 Dec 2026 17:01:31 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.thelandmarkhotel.com/media/drfg4d3g/dinner_at_the_boardwalk_jan256.pdf": {
+   "url": null,
+   "pdf": "2026-05",
+   "lastmod": "Wed, 02 Dec 2026 17:01:32 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.thelandmarkhotel.com/media/vogj4ujv/weekends_at_the_boardwalk__5_.pdf": {
+   "url": null,
+   "pdf": "2026-07",
+   "lastmod": "Wed, 02 Dec 2026 17:01:39 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.cryanshotel.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://cafelounge.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 00:16:08 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://theoarsman.com/reservations/": {
    "url": null,
    "pdf": null,
    "lastmod": null,
    "firstSeen": "2026-12-20T23:05:18Z",
-   "lastChanged": "2026-12-20T23:19:45Z"
+   "lastChanged": "2026-12-23T11:49:11Z"
   },
   "http://www.theoarsman.com/": {
    "url": null,
@@ -1599,6 +2427,13 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.apache.ie/stores/order-pizza-Carrick-on-Shannon": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://divino.ie/wp-content/uploads/2025/07/lunch-menu-A3-folded-1-2-1024x735.png": {
    "url": "2025-07",
    "pdf": null,
@@ -1618,6 +2453,13 @@
    "pdf": null,
    "lastmod": "Fri, 11 Jul 2025 14:09:15 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://alleatapp.com/menu-phoenix-court-restaurant": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Thu, 17 Dec 2026 10:50:50 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://vittosrestaurant.com/wp-content/uploads/2024/09/4pg-Menu-9_202409031723_2-1.png": {
@@ -1648,6 +2490,13 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://theredbankrestaurant.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "http://brbistroandbar.com/": {
    "url": null,
    "pdf": null,
@@ -1676,6 +2525,27 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://www.bushhotel.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.vdacoffee.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Wed, 23 Dec 2026 08:45:02 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://www.aromaasianfood.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Fri, 31 Jul 2026 10:09:15 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://www.buffaloboy.ie/al-a-cart-menu": {
    "url": null,
    "pdf": null,
@@ -1686,8 +2556,36 @@
   "https://murtaghsbar.ie/our-menus/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:17:03 GMT",
+   "lastmod": "Wed, 23 Dec 2026 12:01:44 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://himalayanindianrestaurant.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.chungs.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Mon, 14 Dec 2026 10:26:12 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "https://supermacs.ie/store/carrick-on-shannon/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Thu, 16 Oct 2025 16:33:25 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://www.honestlykitchen.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://cryanshotel.ie/food-menu/sample-carvery-menu/": {
@@ -1714,7 +2612,7 @@
   "https://thebarrelstore.ie/pizzas-snacks-nibbles-menu/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:17:48 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:05:57 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1728,7 +2626,7 @@
   "http://www.dunnesbar.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sat, 19 Dec 2026 16:44:07 GMT",
+   "lastmod": "Tue, 22 Dec 2026 17:47:51 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
@@ -1742,8 +2640,15 @@
   "https://thetipsytailor.ie/": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:29:07 GMT",
+   "lastmod": "Wed, 23 Dec 2026 12:03:01 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
+   "lastChanged": null
+  },
+  "https://swanbar.ie/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
    "lastChanged": null
   },
   "https://www.bluewaylodge.ie/bar-dining/": {
@@ -1760,6 +2665,13 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://battlebridgecaravanandcamping.ie/pub-restaurant": {
+   "url": null,
+   "pdf": null,
+   "lastmod": "Tue, 22 Dec 2026 16:44:15 GMT",
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "http://www.loughkey.ie/": {
    "url": null,
    "pdf": null,
@@ -1767,10 +2679,24 @@
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   },
+  "https://yomarionline.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
+  "http://shootthebreezecafe.wordpress.com/": {
+   "url": null,
+   "pdf": null,
+   "lastmod": null,
+   "firstSeen": "2026-12-23T11:49:11Z",
+   "lastChanged": null
+  },
   "https://leehughes.ie/menus/an-craoibhin.html": {
    "url": null,
    "pdf": null,
-   "lastmod": "Sun, 20 Dec 2026 23:27:52 GMT",
+   "lastmod": "Wed, 23 Dec 2026 11:51:41 GMT",
    "firstSeen": "2026-12-20T23:05:18Z",
    "lastChanged": null
   }
