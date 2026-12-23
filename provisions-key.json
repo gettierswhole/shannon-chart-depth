@@ -1,0 +1,223 @@
+{
+ "checked": "2026-12-23",
+ "note": "Trial, Carrick only. Shops, hours and phones machine-read from Google for the week of 7 Dec 2026 (winter hours); Tesco from Tesco's own page. Christmas hours not read, except Tesco's. Walks machine-read from a router, not walked: Valhalla, 23 Dec 2026, from the bridge end of the public jetty and from an Emerald Star pier; where marked 7 Dec, the OSM router from Google's marina pin. Footpaths not checked. Tesco added from local knowledge.",
+ "shops": [
+  {
+   "area": "Carrick-on-Shannon: public jetty below the bridge, or Emerald Star"
+  },
+  {
+   "days": [
+    "09:00–18:00",
+    "08:00–20:00",
+    "08:00–20:00",
+    "08:00–21:00",
+    "08:00–20:00",
+    "08:00–20:00",
+    "08:00–19:00"
+   ],
+   "kind": "Convenience store",
+   "name": "Fresh Today, 7 Dublin Rd",
+   "phone": "(071) 962 2875",
+   "walk": [
+    "Public jetty: about 310 m, 4 min (7 Dec). Emerald Star: not measured"
+   ]
+  },
+  {
+   "days": [
+    "10:00–18:00",
+    "10:00–20:00",
+    "10:00–20:00",
+    "10:00–20:00",
+    "10:00–20:00",
+    "10:00–20:00",
+    "10:00–20:00"
+   ],
+   "kind": "International grocer (Lithuanian)",
+   "name": "Lituanica",
+   "phone": "(071) 967 1747",
+   "walk": [
+    "Public jetty: about 310 m, 4 min (7 Dec). Emerald Star: not measured"
+   ]
+  },
+  {
+   "days": [
+    "12:00–18:00",
+    "09:30–19:30",
+    "09:30–19:30",
+    "09:30–19:30",
+    "09:30–19:30",
+    "09:30–19:30",
+    "09:30–19:30"
+   ],
+   "kind": "International grocer (Polish)",
+   "name": "Polska Strefa, Bypass Rd",
+   "phone": "087 332 2052",
+   "walk": [
+    "Public jetty: about 310 m, 4 min (7 Dec). Emerald Star: not measured"
+   ]
+  },
+  {
+   "days": [
+    "12:00–21:00",
+    "12:00–21:00",
+    "12:00–21:00",
+    "12:00–22:00",
+    "12:00–22:00",
+    "12:00–22:00",
+    "12:00–22:00"
+   ],
+   "kind": "Off-licence",
+   "name": "Off The Bridge, Bridge St",
+   "phone": "(071) 962 0881",
+   "walk": [
+    "Public jetty: about 377 m, 5 min (7 Dec). Emerald Star: not measured"
+   ]
+  },
+  {
+   "days": [
+    null,
+    null,
+    "09:30–12:00",
+    "09:30–12:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–17:00"
+   ],
+   "kind": "Butcher",
+   "name": "Reynolds Butchers, Main St",
+   "note": "Tue and Wed mornings only, as Google shows it. Not checked.",
+   "phone": "086 263 9002",
+   "walk": [
+    "Public jetty: 450 m, 6 min",
+    "Emerald Star: 344 m, 4 min"
+   ]
+  },
+  {
+   "days": [
+    null,
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–17:00"
+   ],
+   "kind": "Pharmacy",
+   "name": "Kieran's Pharmacy, Main St",
+   "phone": "(071) 962 0130",
+   "walk": [
+    "Public jetty: 546 m, 7 min",
+    "Emerald Star: 440 m, 5 min"
+   ]
+  },
+  {
+   "days": [
+    null,
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:00–18:00",
+    "09:30–17:00"
+   ],
+   "kind": "Pharmacy",
+   "name": "Cox's CarePlus Pharmacy, Primary Care Centre",
+   "phone": "(071) 962 0158",
+   "walk": [
+    "Public jetty: about 574 m, 8 min (7 Dec). Emerald Star: not measured"
+   ]
+  },
+  {
+   "days": [
+    "08:10–22:00",
+    "07:30–22:00",
+    "07:30–22:00",
+    "07:30–22:00",
+    "07:30–22:00",
+    "07:30–22:00",
+    "08:10–22:00"
+   ],
+   "kind": "Fuel station shop",
+   "name": "Lunney's Daybreak, Cortober",
+   "phone": "(071) 967 1878",
+   "walk": [
+    "Public jetty: 596 m, 7 min, over the bridge",
+    "Emerald Star: 718 m, 9 min, over the bridge"
+   ]
+  },
+  {
+   "days": [
+    "08:00–22:00",
+    "06:00–22:00",
+    "06:00–22:00",
+    "06:00–22:00",
+    "06:00–22:00",
+    "06:00–22:00",
+    "06:00–22:00"
+   ],
+   "kind": "Convenience store, fuel, off-licence",
+   "name": "Circle K, Leitrim Rd",
+   "phone": "(071) 961 6702",
+   "walk": [
+    "Public jetty: 848 m, 10 min",
+    "Emerald Star: 743 m, 9 min"
+   ]
+  },
+  {
+   "days": [
+    "09:00–20:00",
+    "08:00–20:00",
+    "08:00–20:00",
+    "08:00–20:00",
+    "08:00–20:00",
+    "08:00–21:00",
+    "08:00–20:00"
+   ],
+   "kind": "Supermarket, with butcher counter, fruit and veg, off-licence (Google's categories)",
+   "name": "Glancy's SuperValu, Sligo Rd, Cortober",
+   "phone": "(071) 962 1010",
+   "walk": [
+    "Public jetty: 950 m, 11 min, over the bridge",
+    "Emerald Star: 1,072 m, 13 min, over the bridge"
+   ]
+  },
+  {
+   "days": [
+    "09:00–21:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00"
+   ],
+   "kind": "Supermarket",
+   "name": "Lidl, Boyle Rd",
+   "phone": "(01) 920 3010",
+   "walk": [
+    "Public jetty: 992 m, 12 min, over the bridge",
+    "Emerald Star: 1,114 m, 14 min, over the bridge"
+   ]
+  },
+  {
+   "days": [
+    "",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00",
+    "08:00–22:00"
+   ],
+   "kind": "Supermarket",
+   "name": "Tesco, Rosebank Retail Park, Old Dublin Rd",
+   "note": "Usual Sunday hours not read. Christmas week, from Tesco's page on 23 Dec: Wed 23 open to midnight, Thu 24 07:00–19:00, Fri 25 closed, Sat 26 10:00–18:00, Sun 27 09:00–20:00.",
+   "phone": "(0818) 555 162",
+   "walk": [
+    "Public jetty: 1,262 m, 15 min from the bridge end; 1,113 m, 13 min from the downstream end",
+    "Emerald Star: 1,713 m, 20 min"
+   ]
+  }
+ ],
+ "trial": true
+}

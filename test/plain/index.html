@@ -364,7 +364,7 @@
 // Fallback: if slim.json and live.json both fail, tries data.json.
 (function () {
   var BASE = window.SHANNON_BASE || "";
-  var subs = [], slim = null, cache = null, site, esb, food = {}, full = {}, foodWanted = {}, fullWanted = {};
+  var subs = [], slim = null, cache = null, site, esb, food = {}, full = {}, foodWanted = {}, fullWanted = {}, prov = {}, provWanted = {};
   function get(name) {
     return fetch(BASE + name + "?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
@@ -382,6 +382,7 @@
     if (path === "notices/site") return site;
     if (path === "esb/derg") return esb;
     var p = path.split("/");
+    if (p[0] === "provisions") return prov[p[1]];
     if (p[0] === "food") return food[p[1]] || (cache && cache.food ? cache.food[p[1]] : undefined);
     var src = cache || slim;
     if (!src) return undefined;
@@ -400,6 +401,11 @@
   function loadFood(rid) {
     if (!rid || foodWanted[rid]) return;
     foodWanted[rid] = 1;
+    // Provisions (trial): provisions-<stretch>.json, only for the stretches listed here, so no request is wasted on a missing file.
+    if (["key"].indexOf(rid) >= 0 && !provWanted[rid]) {
+      provWanted[rid] = 1;
+      get("provisions-" + rid + ".json").then(function (j) { if (j && Array.isArray(j.shops)) { prov[rid] = j; deliver("provisions/" + rid); } else provWanted[rid] = 0; });
+    }
     get("food-" + rid + ".json").then(function (j) { if (j) { food[rid] = j; deliver("food/" + rid); } else foodWanted[rid] = 0; });
   }
   function shownReach() { try { return localStorage.getItem("shannon.reach") || "derg"; } catch (e) { return "derg"; } }
@@ -2090,6 +2096,39 @@
       det.appendChild(inner);
       wrap.appendChild(det);
     });
+    // Provisions (trial, 23 Dec 2026, owner's request): shops near a mooring, read from provisions/<stretch>. Drawn only where that record exists.
+    if (r.shops && r.shops.length) {
+      var nShop = r.shops.filter(function (v) { return !v.area; }).length;
+      var sdet = document.createElement("details"); sdet.className = "food-menu"; sdet.id = "food-shops";
+      if (load("shannon.open.shops") === "1") sdet.open = true;
+      sdet.addEventListener("toggle", function () { save("shannon.open.shops", sdet.open ? "1" : "0"); });
+      var ssum = document.createElement("summary");
+      ssum.innerHTML = '<span class="food-title"></span> <span class="food-count"></span>';
+      ssum.querySelector(".food-title").textContent = "Provisions (trial)";
+      ssum.querySelector(".food-count").textContent = nShop + (nShop === 1 ? " shop" : " shops");
+      sdet.appendChild(ssum);
+      var sinner = document.createElement("div"); sinner.className = "food";
+      var shopHrs = function (v, i) { var x = v.days ? v.days[i] : undefined; return x === null ? "closed" : (x || "not known"); };
+      r.shops.forEach(function (v) {
+        if (v.area) { var sh = document.createElement("h3"); sh.textContent = v.area; sinner.appendChild(sh); return; }
+        var sd = document.createElement("div"); sd.className = "venue";
+        var stop = document.createElement("div"); stop.className = "venue-top";
+        var sn = document.createElement("span"); sn.className = "venue-name"; sn.textContent = v.name; stop.appendChild(sn);
+        if (v.phone) { var sp = link(v.phone, "tel:" + v.phone.replace(/\(0\)|[^+\d]/g, "")); sp.className = "num"; stop.appendChild(sp); }
+        sd.appendChild(stop);
+        [v.kind].concat(v.walk || []).forEach(function (txt) { if (!txt) return; var sw = document.createElement("span"); sw.className = "where"; sw.textContent = txt; sd.appendChild(sw); });
+        var st = document.createElement("span"), closedToday = v.days && v.days[dow] === null;
+        st.className = "today-hrs" + (closedToday ? " closed" : "");
+        st.textContent = "Today: " + shopHrs(v, dow) + " \u00b7 Tomorrow: " + shopHrs(v, (dow + 1) % 7) + " \u00b7 Sun: " + shopHrs(v, 0);
+        sd.appendChild(st);
+        if (v.note) { var snt = document.createElement("span"); snt.className = "where"; snt.textContent = v.note; sd.appendChild(snt); }
+        sinner.appendChild(sd);
+      });
+      if (r.shopsNote) { var sfn = document.createElement("p"); sfn.className = "fine"; sfn.textContent = r.shopsNote; sinner.appendChild(sfn); }
+      sdet.appendChild(sinner);
+      wrap.appendChild(sdet);
+      $("food-sum").textContent += " Shops (trial): " + nShop + ".";
+    }
     function venueCard(v) {
       if (v.area) { var h = document.createElement("h3"); h.textContent = v.area; return h; }
       var d = document.createElement("div"); d.className = "venue";
@@ -2718,6 +2757,16 @@
         if (data.checked) ree.foodChecked = data.checked;
         render();
       }, function () {});
+      // Provisions (trial): one record per stretch. Drawn only where a record exists.
+      ["derg", "mid", "ree", "key"].forEach(function (rid) {
+        db.doc("provisions/" + rid).onSnapshot(function (snap) {
+          var rr = byId(rid); if (!rr) return;
+          var data = snap.exists ? snap.data() : null;
+          rr.shops = data && Array.isArray(data.shops) ? data.shops.filter(function (v) { return v && (v.area || v.name); }) : null;
+          rr.shopsNote = (data && data.note) || "";
+          render();
+        }, function () {});
+      });
       ["derg", "mid", "key"].forEach(function (rid) {
         db.doc("food/" + rid).onSnapshot(function (snap) {
           if (!snap.exists) return;

@@ -27,7 +27,7 @@ shim = r'''<script>
 // Fallback: if slim.json and live.json both fail, tries data.json.
 (function () {
   var BASE = window.SHANNON_BASE || "";
-  var subs = [], slim = null, cache = null, site, esb, food = {}, full = {}, foodWanted = {}, fullWanted = {};
+  var subs = [], slim = null, cache = null, site, esb, food = {}, full = {}, foodWanted = {}, fullWanted = {}, prov = {}, provWanted = {};
   function get(name) {
     return fetch(BASE + name + "?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
@@ -45,6 +45,7 @@ shim = r'''<script>
     if (path === "notices/site") return site;
     if (path === "esb/derg") return esb;
     var p = path.split("/");
+    if (p[0] === "provisions") return prov[p[1]];
     if (p[0] === "food") return food[p[1]] || (cache && cache.food ? cache.food[p[1]] : undefined);
     var src = cache || slim;
     if (!src) return undefined;
@@ -63,6 +64,11 @@ shim = r'''<script>
   function loadFood(rid) {
     if (!rid || foodWanted[rid]) return;
     foodWanted[rid] = 1;
+    // Provisions (trial): provisions-<stretch>.json, only for the stretches listed here, so no request is wasted on a missing file.
+    if (["key"].indexOf(rid) >= 0 && !provWanted[rid]) {
+      provWanted[rid] = 1;
+      get("provisions-" + rid + ".json").then(function (j) { if (j && Array.isArray(j.shops)) { prov[rid] = j; deliver("provisions/" + rid); } else provWanted[rid] = 0; });
+    }
     get("food-" + rid + ".json").then(function (j) { if (j) { food[rid] = j; deliver("food/" + rid); } else foodWanted[rid] = 0; });
   }
   function shownReach() { try { return localStorage.getItem("shannon.reach") || "derg"; } catch (e) { return "derg"; } }
