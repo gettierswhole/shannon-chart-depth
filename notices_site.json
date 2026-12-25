@@ -1,23 +1,8 @@
 {
 "v": 2,
-"checked": "2026-12-25T08:50:24Z",
+"checked": "2026-12-25T09:50:25Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
-{
-"no": "129",
-"year": "2026",
-"update": false,
-"special": false,
-"title": "Marine Notice No. 129 of 2026",
-"heading": "Lower Bann Navigation Update",
-"posted": "2026-12-11",
-"url": "https://www.waterwaysireland.org/news/marine-notice-no-129-of-2026",
-"detail": "Lower Bann Navigation Update Posted: 11/12/2026",
-"firstSeen": "2026-12-11T09:50:49Z",
-"listed": true,
-"shannon": false,
-"kind": ""
-},
 {
 "no": "126",
 "year": "2026",
@@ -169,10 +154,27 @@
 "listed": true,
 "shannon": true,
 "kind": ""
+},
+{
+"no": "129",
+"year": "2026",
+"update": false,
+"special": false,
+"title": "Marine Notice No. 129 of 2026",
+"heading": "Lower Bann Navigation Update",
+"posted": "2026-12-11",
+"url": "https://www.waterwaysireland.org/news/marine-notice-no-129-of-2026",
+"detail": "Lower Bann Navigation Update Posted: 11/12/2026",
+"firstSeen": "2026-12-11T09:50:49Z",
+"listed": false,
+"shannon": false,
+"kind": "",
+"missed": 1,
+"missedSince": "2026-12-25T09:50:25Z"
 }
 ],
-"lastGood": "2026-12-25T08:50:24Z",
-"count": 9,
+"lastGood": "2026-12-25T09:50:25Z",
+"count": 8,
 "liveNote": true,
 "ok": true
 }
