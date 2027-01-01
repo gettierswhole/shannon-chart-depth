@@ -1,6 +1,6 @@
 {
 "v": 2,
-"checked": "2027-01-01T12:50:50Z",
+"checked": "2027-01-01T13:50:55Z",
 "source": "https://www.waterwaysireland.org/news?tabId=tabbedsection&tabName=marinenotices",
 "items": [
 {
@@ -69,8 +69,8 @@
 "baseline": true,
 "text": "ESB Ardnacrusha Navigation Locks will temporarily close for six months, starting on Thursday, 1 October 2026, to Wednesday, 31 March 2027 inclusive.\n\nClosure is required by ESB to facilitate essential maintenance on plant and electrical equipment associated with the operation of the navigation lock gates. During this period, vessels will not be able to transit the Ardnacrusha navigation locks.\n\nMasters of vessels navigating this section of the Shannon are requested to take account of the closure when planning their journeys and to make alternative arrangements where necessary.\n\nESB has advised that it will provide a further update on the progress of the works in advance of the planned reopening date, here: ESB Sustainable Rivers\n\nWaterways Ireland recognises this may cause inconvenience for some boaters; please reach out to us if you need assistance.\n\nPeter Harty\nInspector of Navigation\nInspectorate.Athlone@waterwaysireland.org",
 "textHash": "46462886a04bebce",
-"textAt": "2026-12-31T13:50:51Z",
-"textTried": "2026-12-31T13:50:51Z",
+"textAt": "2027-01-01T13:50:57Z",
+"textTried": "2027-01-01T13:50:57Z",
 "pageHeading": "Shannon Navigation Ardnacrusha Locks – Temporary Closure",
 "listed": true,
 "shannon": true,
@@ -157,7 +157,7 @@
 "delisted": "2026-12-31T15:50:59Z"
 }
 ],
-"lastGood": "2027-01-01T12:50:50Z",
+"lastGood": "2027-01-01T13:50:55Z",
 "count": 7,
 "liveNote": true,
 "ok": true
